@@ -103,7 +103,8 @@ export function Footer() {
 
         <div className="pt-8 border-t border-white/[0.08] flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-white/70 text-center">
           <p>© {currentYear} {branding.businessName}. All rights reserved.</p>
-          <div className="flex gap-6">
+          <div className="flex flex-wrap items-center justify-center gap-6">
+            <button type="button" onClick={() => window.dispatchEvent(new Event("w3c-open-cookie-settings"))} className="hover:text-white transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-sm">Cookie settings</button>
             {navigation.footerLegalLinks.map((link) => (
               <Link key={link.href} href={link.href} className="hover:text-white transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-sm">
                 {link.label}
