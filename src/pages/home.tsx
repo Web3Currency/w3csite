@@ -38,6 +38,8 @@ const getProjectImage = (id: string) => {
       return "https://i.imgur.com/oFxxGhs.jpeg";
     case "w3c-pi-bookings":
       return "https://i.imgur.com/UofCtfk.jpeg";
+    case "demola-adetola":
+      return "/projects/demola-adetola-preview.jpg";
     default:
       return "";
   }
@@ -182,10 +184,10 @@ export default function Home() {
     }
   };
 
-  // Featured projects on the homepage (Gold Marine Group and CEECAR Bot)
+  // Featured projects on the homepage
   const featuredProjects = [
     projects.find(p => p.id === "w3c-pi-bookings"),
-    projects.find(p => p.id === "gold-marine-group")
+    projects.find(p => p.id === "demola-adetola")
   ].filter((p): p is typeof projects[0] => !!p);
 
   const schemaOrg = {
@@ -508,6 +510,7 @@ export default function Home() {
                       <span>
                         {project.id === "w3c-digital-network" && "web3currency.online"}
                         {project.id === "gold-marine-group" && "goldmarinegroup.com"}
+                        {project.id === "demola-adetola" && "demolaadetola.ng"}
                         {project.id === "w3c-test-token-tracker" && "tw3c-tracker.vercel.app"}
                         {project.id === "w3c-pi-bookings" && "app.web3currency.online"}
                         {project.id === "ceecar" && "t.me/ceecarbot"}
