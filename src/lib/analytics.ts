@@ -34,8 +34,33 @@ const logDev = (message: string, ...args: any[]) => {
 /**
  * Initializes all tracking scripts programmatically to keep index.html clean and modular.
  */
-export const initAnalytics = () => {
+const ANALYTICS_CONSENT_KEY = 'w3c-analytics-consent';
+
+export type AnalyticsConsent = 'accepted' | 'declined' | null;
+
+export const getAnalyticsConsent = (): AnalyticsConsent => {
+  if (typeof window === 'undefined') return null;
+  try {
+    const value = window.localStorage.getItem(ANALYTICS_CONSENT_KEY);
+    return value === 'accepted' || value === 'declined' ? value : null;
+  } catch {
+    return null;
+  }
+};
+
+export const revokeAnalytics = () => {
   if (typeof window === 'undefined') return;
+  if (window.clarity) window.clarity('consent', false);
+  if (window.gtag) window.gtag('consent', 'update', { analytics_storage: 'denied' });
+  const names = document.cookie.split(';').map((cookie) => cookie.trim().split('=')[0]);
+  names.filter((name) => name === '_ga' || name.startsWith('_ga_') || name === '_clck' || name === '_clsk')
+    .forEach((name) => {
+      document.cookie = name + '=; Max-Age=0; path=/; SameSite=Lax';
+    });
+};
+
+export const initAnalytics = () => {
+  if (typeof window === 'undefined' || getAnalyticsConsent() !== 'accepted') return;
 
   logDev('Initializing telemetry integrations...');
 
@@ -112,7 +137,7 @@ export const initAnalytics = () => {
  * @param path The relative URL path of the page
  */
 export const trackPageView = (path: string) => {
-  if (typeof window === 'undefined') return;
+  if (typeof window === 'undefined' || getAnalyticsConsent() !== 'accepted') return;
 
   logDev(`Page View: ${path}`);
 
@@ -129,7 +154,7 @@ export const trackPageView = (path: string) => {
  * Sends a custom analytics event.
  */
 export const trackEvent = (action: string, category: string, label?: string, value?: number) => {
-  if (typeof window === 'undefined') return;
+  if (typeof window === 'undefined' || getAnalyticsConsent() !== 'accepted') return;
 
   logDev(`Event Tracked - Action: "${action}" | Category: "${category}" | Label: "${label || 'N/A'}"`, value !== undefined ? `| Value: ${value}` : '');
 
