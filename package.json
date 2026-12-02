@@ -15,7 +15,9 @@
     "react": "19.1.0",
     "react-dom": "19.1.0",
     "wouter": "^3.3.5",
-    "maplibre-gl": "^6.19.0"
+    "maplibre-gl": "^6.19.0",
+    "@vercel/analytics": "^1.5.0",
+    "@vercel/speed-insights": "^1.2.0"
   },
   "devDependencies": {
     "@hookform/resolvers": "^3.10.0",
