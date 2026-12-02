@@ -436,13 +436,11 @@ export default function Home() {
             </h2>
           </motion.div>
 
-          <div className="grid grid-cols-2 md:grid-cols-3 gap-4 md:gap-6">
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6">
             {[
               { label: "Total Transaction Volume", value: totalVolumeFormatted, icon: TrendingUp },
               { label: "Trades Completed", value: totalTrades.toString(), icon: ArrowLeftRight },
               { label: "Community Members", value: metrics.communitySize, icon: Users },
-              { label: "Protocol Explored", value: metrics.testnetsCompleted, icon: Compass },
-              { label: "People Supported", value: metrics.clientsSupported, icon: Headset },
               { label: "Year Founded", value: metrics.activeSince, icon: Ribbon },
             ].map((sc, index) => {
               const Icon = sc.icon;
@@ -452,7 +450,7 @@ export default function Home() {
                   initial={prefersReducedMotion ? false : metricCardEntrances[index]}
                   whileInView={{ opacity: 1, x: 0, y: 0, rotate: 0, scale: 1, filter: "blur(0px)" }}
                   viewport={{ once: true, amount: 0.2 }}
-                  transition={{ duration: 1.05, delay: (["Total Transaction Volume", "Trades Completed", "Community Members", "Protocol Explored", "People Supported", "Year Founded"].indexOf(sc.label) % 3) * 0.13, ease: [0.16, 1, 0.3, 1] }}
+                  transition={{ duration: 1.05, delay: (["Total Transaction Volume", "Trades Completed", "Community Members", "Year Founded"].indexOf(sc.label) % 4) * 0.13, ease: [0.16, 1, 0.3, 1] }}
                 >
                   <GlassCard className="relative h-full flex flex-col items-center justify-center text-center min-w-0 rounded-2xl bg-[#0A0A0A] border border-white/[0.06] p-8 backdrop-blur-none transition-all duration-300 hover:bg-[#0E0E0E] hover:border-white/[0.12]">
                     <div className="w-10 h-10 md:w-12 md:h-12 rounded-lg bg-primary/10 border border-primary/20 flex items-center justify-center text-primary mb-4">
