@@ -217,7 +217,7 @@ export default function About() {
                   viewport={{ once: true, margin: "-50px" }}
                   transition={{ duration: 0.5, delay: idx * 0.06 }}
                 >
-                  <GlassCard className="p-6 h-full border-white/10 bg-white/[0.015] hover:border-primary/20 transition-all">
+                  <GlassCard className="p-6 h-full border-0 hover:border-0 bg-white/[0.015] transition-all">
                     <div className="w-11 h-11 rounded-xl bg-primary/10 border border-primary/20 flex items-center justify-center text-primary mb-5">
                       <Icon className="w-5 h-5" />
                     </div>
@@ -266,7 +266,7 @@ export default function About() {
                   viewport={{ once: true, margin: "-50px" }}
                   transition={{ duration: 0.5, delay: idx * 0.06 }}
                 >
-                  <GlassCard className="p-7 h-full border-white/10 bg-white/[0.015] hover:border-primary/20 transition-all">
+                  <GlassCard className="p-7 h-full border-0 hover:border-0 bg-white/[0.015] transition-all">
                     <div className="w-11 h-11 rounded-xl bg-primary/10 border border-primary/20 flex items-center justify-center text-primary mb-5">
                       <Icon className="w-5 h-5" />
                     </div>
@@ -332,7 +332,7 @@ export default function About() {
             <div className="flex justify-center">
               <Link
                 href="/contact"
-                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-4 rounded-xl bg-primary text-black font-bold text-base sm:text-lg border border-primary/40 hover:border-primary transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-black"
+                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-4 rounded-xl bg-primary text-black font-bold text-base sm:text-lg border-0 hover:border-0 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-black"
               >
                 Start a Conversation
                 <ArrowRight className="w-4 h-4" />
