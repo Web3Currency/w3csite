@@ -8,6 +8,7 @@ import { ScrollToTop } from "@/components/layout/ScrollToTop";
 import { BackToTop } from "@/components/layout/BackToTop";
 import { AnimatePresence } from "framer-motion";
 import { initAnalytics, trackPageView } from "@/lib/analytics";
+import { CookieConsent } from "@/components/shared/cookie-consent";
 import { ErrorBoundary } from "@/components/shared/error-boundary";
 import { WhatsAppEnquiryAssistant } from "@/components/shared/WhatsAppEnquiryAssistant";
 import { branding } from "@/config/branding";
@@ -83,6 +84,7 @@ function App() {
           <Layout>
             <ErrorBoundary><Router /></ErrorBoundary>
           </Layout>
+          <CookieConsent />
           <WhatsAppEnquiryAssistant
             businessName={branding.businessName}
             businessDescription="Digital solutions, Web3 services and community support."
