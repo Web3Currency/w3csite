@@ -154,4 +154,29 @@ export const projects: Project[] = [
       { label: "Digital Consulting & Strategy", href: "/services?tab=consulting" }
     ]
   },
+  {
+    id: "demola-adetola",
+    title: "Demola Adetola & Co.",
+    category: "Corporate Website",
+    shortDescription: "A corporate real estate website featuring property listings and professional services, designed to help clients explore properties and contact the firm.",
+    problem: "",
+    role: "",
+    tags: [],
+    status: "Completed",
+    statusColorClass: "bg-emerald-500/10 text-emerald-400 border-emerald-500/20",
+    colorClass: "text-emerald-400 bg-emerald-400/10",
+    externalLink: "https://demolaadetola.ng",
+    overview: "",
+    challenge: "",
+    approach: "",
+    solution: "",
+    lessonsLearned: "",
+    keyHighlights: [],
+    keyFeatures: [
+      "Property listings and discovery",
+      "Responsive navigation and page layout",
+      "Direct client enquiry path"
+    ],
+    relatedServices: []
+  },
 ];
