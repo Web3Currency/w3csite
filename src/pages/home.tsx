@@ -296,7 +296,7 @@ export default function Home() {
                 </Link>
                 <Link 
                   href="/services" 
-                  className="inline-flex items-center justify-center px-8 py-4 rounded-full bg-transparent border border-white/15 text-white font-semibold text-lg transition-all hover:bg-white/5 hover:border-white/30 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-black"
+                  className="inline-flex items-center justify-center px-8 py-4 rounded-full bg-transparent border-0 text-white font-semibold text-lg transition-all hover:bg-white/5 hover:border-white/30 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-black"
                 >
                   {hero.secondaryCta}
                 </Link>
@@ -454,7 +454,7 @@ export default function Home() {
                   viewport={{ once: true, amount: 0.2 }}
                   transition={{ duration: 1.05, delay: (["Total Transaction Volume", "Trades Completed", "Community Members", "Year Founded"].indexOf(sc.label) % 4) * 0.13, ease: [0.16, 1, 0.3, 1] }}
                 >
-                  <GlassCard className="relative h-full flex flex-col items-center justify-center text-center min-w-0 rounded-2xl bg-[#0A0A0A] border border-white/[0.06] p-8 backdrop-blur-none transition-all duration-300 hover:bg-[#0E0E0E] hover:border-white/[0.12]">
+                  <GlassCard className="relative h-full flex flex-col items-center justify-center text-center min-w-0 rounded-2xl bg-[#0A0A0A] border-0 p-8 backdrop-blur-none transition-all duration-300 hover:bg-[#0E0E0E] hover:border-white/[0.12]">
                     <div className="w-10 h-10 md:w-12 md:h-12 rounded-lg bg-primary/10 border border-primary/20 flex items-center justify-center text-primary mb-4">
                       <Icon className="w-5 h-5 md:w-6 md:h-6" />
                     </div>
@@ -495,9 +495,9 @@ export default function Home() {
                 whileInView={{ opacity: 1, y: 0, scale: 1 }}
                 viewport={{ once: true, amount: 0.2 }}
                 transition={{ duration: 0.8, delay: i * 0.18, ease: [0.22, 1, 0.36, 1] }}
-                className="p-4 group rounded-2xl border-white/[0.08] hover:border-white/[0.15] transition-all duration-300 bg-white/[0.01]"
+                className="p-4 group rounded-2xl border-0 hover:border-0 transition-all duration-300 bg-white/[0.01]"
               >
-                <div className="aspect-video rounded-2xl overflow-hidden mb-6 relative bg-zinc-950 border border-white/10 flex flex-col justify-between">
+                <div className="aspect-video rounded-2xl overflow-hidden mb-6 relative bg-zinc-950 border-0 flex flex-col justify-between">
                   {/* Browser Header */}
                   <div className="bg-zinc-900/80 px-4 py-2 border-b border-white/5 flex items-center justify-between shrink-0">
                     <div className="flex gap-1.5">
@@ -542,7 +542,7 @@ export default function Home() {
           </div>
 
           <div className="flex flex-col items-center justify-center mt-12 gap-3">
-            <Link href="/projects" className="inline-flex items-center gap-2 px-6 py-3 rounded-xl border border-white/10 bg-white/5 hover:bg-white/10 hover:border-primary/20 hover:text-primary text-white text-sm font-semibold transition-all duration-300">
+            <Link href="/projects" className="inline-flex items-center gap-2 px-6 py-3 rounded-xl border-0 bg-white/5 hover:bg-white/10 hover:border-0 hover:text-primary text-white text-sm font-semibold transition-all duration-300">
               {projectsTeaser.ctaText} <ArrowRight className="w-4 h-4" />
             </Link>
           </div>
@@ -612,7 +612,7 @@ export default function Home() {
                     return (
                       <MotionGlassCard
                         key={`${review.id}-${idx}`}
-                        className="p-7 md:p-8 border-white/10 bg-white/[0.025] flex flex-col justify-between min-w-0 shrink-0 basis-full md:basis-[calc(50%-0.5rem)] xl:basis-[calc(33.333%-0.667rem)] snap-start min-h-[260px]"
+                        className="p-7 md:p-8 border-0 bg-white/[0.025] flex flex-col justify-between min-w-0 shrink-0 basis-full md:basis-[calc(50%-0.5rem)] xl:basis-[calc(33.333%-0.667rem)] snap-start min-h-[260px]"
                       >
                         <div>
                           <div className="flex gap-0.5 mb-4 text-amber-400" aria-label={`${review.rating} out of 5 stars`}>
