@@ -279,7 +279,7 @@ export default function LedgerPage() {
             <h1 className="mb-6 text-2xl sm:text-3xl font-semibold tracking-wide text-white/90 text-center">W3C DESK Transaction History</h1>
 
             {/* Total Volume Card */}
-            <GlassCard className="p-8 relative overflow-hidden bg-gradient-to-br from-[#0A0A0A] to-[#0F0F0F] border border-white/5 shadow-2xl text-center">
+            <GlassCard className="p-8 relative overflow-hidden bg-gradient-to-br from-[#0A0A0A] to-[#0F0F0F] border-0 shadow-2xl text-center">
               <div className="mb-4 text-center">
                 <TerminalText className="text-white/30 font-bold">W3C DESK 2026 Total Volume</TerminalText>
               </div>
@@ -331,7 +331,7 @@ export default function LedgerPage() {
             </div>
 
             {/* MARKET ANALYTICS CARD */}
-            <GlassCard className="p-6 relative border border-white/5 space-y-6 bg-gradient-to-br from-[#0A0A0A] to-[#0D0D0D]">
+            <GlassCard className="p-6 relative border-0 space-y-6 bg-gradient-to-br from-[#0A0A0A] to-[#0D0D0D]">
               <div className="grid grid-cols-2 gap-4">
                 <div className="p-3 rounded-xl border bg-white/[0.02] border-white/[0.05] text-center">
                   <TerminalText className="text-white/30 block mb-1">Period Volume</TerminalText>
