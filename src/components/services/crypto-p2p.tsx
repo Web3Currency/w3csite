@@ -469,11 +469,7 @@ export default function CryptoP2P({ onNavigateToTab }: { onNavigateToTab: (tab: 
                 ? `Step ${step + 1} of ${questions.length}`
                 : "Start with your transaction"}
             </span>
-            <span className="text-right">
-              {answers.tradeType
-                ? `${progress}% complete`
-                : "A few questions to arrange your trade"}
-            </span>
+            {answers.tradeType && <span className="text-right">{`${progress}% complete`}</span>}
           </div>
 
           <div
