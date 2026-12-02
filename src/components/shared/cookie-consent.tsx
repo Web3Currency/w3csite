@@ -1,4 +1,6 @@
 import { useEffect, useState } from "react";
+import { Analytics } from "@vercel/analytics/react";
+import { SpeedInsights } from "@vercel/speed-insights/react";
 import { Link } from "wouter";
 import { getAnalyticsConsent, initAnalytics, revokeAnalytics, trackPageView } from "@/lib/analytics";
 
@@ -6,9 +8,12 @@ const CONSENT_KEY = "w3c-analytics-consent";
 
 export function CookieConsent() {
   const [visible, setVisible] = useState(false);
+  const [accepted, setAccepted] = useState(false);
 
   useEffect(() => {
-    setVisible(getAnalyticsConsent() === null);
+    const consent = getAnalyticsConsent();
+    setAccepted(consent === "accepted");
+    setVisible(consent === null);
     const openSettings = () => setVisible(true);
     window.addEventListener("w3c-open-cookie-settings", openSettings);
     return () => window.removeEventListener("w3c-open-cookie-settings", openSettings);
@@ -21,6 +26,7 @@ export function CookieConsent() {
       // If storage is unavailable, the visitor's choice still applies for this page.
     }
     setVisible(false);
+    setAccepted(choice === "accepted");
     if (choice === "accepted") {
       initAnalytics();
       trackPageView(window.location.pathname);
@@ -29,10 +35,10 @@ export function CookieConsent() {
     }
   };
 
-  if (!visible) return null;
-
   return (
-    <section
+    <>
+      {accepted && <><Analytics /><SpeedInsights /></>}
+      {visible && <section
       role="region"
       aria-label="Cookie and analytics preferences"
       className="fixed inset-x-3 bottom-3 z-[100] mx-auto max-w-3xl rounded-2xl border border-white/15 bg-zinc-950 p-5 shadow-2xl sm:inset-x-6 sm:bottom-6 sm:p-6"
@@ -56,6 +62,7 @@ export function CookieConsent() {
           </button>
         </div>
       </div>
-    </section>
+    </section>}
+    </>
   );
 }
