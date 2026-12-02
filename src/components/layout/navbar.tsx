@@ -78,14 +78,11 @@ export function Navbar() {
               alt={branding.businessName} 
               className="h-10 sm:h-12 w-auto min-w-[40px] max-w-[160px] object-contain transition-transform duration-300 group-hover:scale-105"
             />
-            <span className="font-display font-bold text-xl tracking-tight text-white hidden sm:block">
-              {branding.businessName.replace("W3C ", "")}
-            </span>
           </Link>
 
           {/* Desktop Nav */}
           <nav className="hidden md:flex items-center gap-8">
-            {navigation.headerLinks.map((link) => (
+            {navigation.headerLinks.filter((link) => link.label !== "FAQ").map((link) => (
               <Link 
                 key={link.href} 
                 href={link.href}
