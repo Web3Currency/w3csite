@@ -289,19 +289,6 @@ export default function Projects() {
                         />
                         <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/10 to-transparent pointer-events-none" />
                         
-                        {/* Interactive overlay text */}
-                        <div className="absolute bottom-3 left-4 right-4 flex items-center justify-between z-10">
-                          <span className="text-[10px] font-mono font-bold text-white tracking-wider bg-black/60 backdrop-blur-sm px-2 py-0.5 rounded border border-white/10 uppercase">
-                            {project.id === "w3c-digital-network" && "W3C Digital"}
-                            {project.id === "gold-marine-group" && "Gold Marine"}
-                            {project.id === "w3c-test-token-tracker" && "Pi Token Explorer"}
-                            {project.id === "ceecar" && "Ceecar"}
-                            {project.id === "demola-adetola" && "Demola Adetola & Co."}
-                          </span>
-                          <span className="text-[8px] font-mono text-white/60 bg-black/60 backdrop-blur-sm px-1.5 py-0.5 rounded uppercase">
-                            Live Preview
-                          </span>
-                        </div>
                       </div>
                     </div>
 
