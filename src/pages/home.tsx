@@ -361,6 +361,7 @@ export default function Home() {
                     delay={0}
                     iconStyle={features.list[activeService].iconStyle}
                     glassStyle={features.list[activeService].title === "Other Services"}
+                    borderless
                   />
                 </motion.div>
               </AnimatePresence>
@@ -380,6 +381,7 @@ export default function Home() {
                   delay={feature.delay}
                   iconStyle={feature.iconStyle}
                   glassStyle={feature.title === "Other Services"}
+                  borderless
                 />
               ))}
             </div>
