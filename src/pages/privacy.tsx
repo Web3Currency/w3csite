@@ -107,7 +107,13 @@ export default function Privacy() {
                 The website code currently supports Google Analytics 4 and Microsoft Clarity. Where enabled, Google Analytics may receive page views and selected interaction events, including contact-link clicks and W3C DESK calculator activity. Microsoft Clarity may collect website interaction and session-recording data.
               </p>
               <p className="mt-2">
-                These tools are used to understand how the website is used, improve services, monitor performance, and maintain security. Their collection and processing are also subject to the privacy practices of the respective providers.
+                These optional analytics tools are intended to run only after you accept analytics in the site's consent notice. If you decline, the site does not initialize GA4 or Clarity. You can change your choice at any time using Cookie settings in the footer.
+              </p>
+              <p className="mt-2">
+                The site also makes functional requests to service providers: Supabase for public trade metrics and ledger data, TheReviews.net for published reviews, Gate.io for supported-network information, and OpenFreeMap for the contact-page map. The site loads fonts from Google Fonts. These requests may transmit technical connection data such as your IP address and request information to the respective provider. They are not controlled by the optional analytics preference.
+              </p>
+              <p className="mt-2">
+                The site does not use its contact form to store your message in a W3C database. It prepares an email for you to send using your email application. Website-project questionnaire answers remain in your browser until you choose to open WhatsApp, Telegram, or email with the prepared message.
               </p>
             </div>
 
