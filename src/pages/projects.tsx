@@ -37,6 +37,8 @@ const getProjectImage = (id: string) => {
       return "https://i.imgur.com/LxEW3ye.jpeg";
     case "w3c-pi-bookings":
       return "https://i.imgur.com/UofCtfk.jpeg";
+    case "demola-adetola":
+      return "/projects/demola-adetola-preview.jpg";
     case "ceecar":
       return "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=800&q=80";
     default:
@@ -271,6 +273,7 @@ export default function Projects() {
                             {project.id === "w3c-test-token-tracker" && "apppitokenexplor8194.pinet.com"}
                         {project.id === "w3c-pi-bookings" && "app.web3currency.online"}
                             {project.id === "ceecar" && "t.me/ceecarbot"}
+                            {project.id === "demola-adetola" && "demolaadetola.ng"}
                           </span>
                         </div>
                         <div className="w-6 shrink-0" />
@@ -293,6 +296,7 @@ export default function Projects() {
                             {project.id === "gold-marine-group" && "Gold Marine"}
                             {project.id === "w3c-test-token-tracker" && "Pi Token Explorer"}
                             {project.id === "ceecar" && "Ceecar"}
+                            {project.id === "demola-adetola" && "Demola Adetola & Co."}
                           </span>
                           <span className="text-[8px] font-mono text-white/60 bg-black/60 backdrop-blur-sm px-1.5 py-0.5 rounded uppercase">
                             Live Preview
