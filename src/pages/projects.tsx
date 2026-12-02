@@ -8,7 +8,9 @@ import {
   CheckCircle2, 
   Layers, 
   Laptop, 
-  ShieldCheck, 
+  Globe, 
+  Palette, 
+  GitBranch, 
   Cpu, 
   Code, 
   Terminal, 
@@ -62,19 +64,19 @@ export default function Projects() {
     },
     {
       title: "Development & Deployment",
-      icon: FolderGit2,
+      icon: GitBranch,
       tags: ["Version Control", "Deployment", "Database Integration", "API Integration", "Data Management"],
       description: "The supporting systems behind reliable delivery, including version control, deployment, data storage, databases, and connections between digital services."
     },
     {
       title: "Design & Experience",
-      icon: Layers,
+      icon: Palette,
       tags: ["Visual Direction", "Responsive Design", "User Flows", "Business Websites", "Clear Interfaces"],
       description: "A practical design approach focused on visual direction, clarity, usability, consistency, and helping people understand what a digital product offers."
     },
     {
       title: "Web3 Experience",
-      icon: ShieldCheck,
+      icon: Globe,
       tags: ["Crypto Operations", "Blockchain Projects", "Testnet Work", "Web3 Communities", "Digital Asset Research"],
       description: "Hands-on experience across crypto operations, blockchain projects, testnet work, digital asset research, and Web3 community tools."
     }
@@ -90,7 +92,14 @@ export default function Projects() {
     { id: "automation", label: "Automation & Bots" }
   ];
 
-  const filteredProjects = projects.filter((project) => {
+  const orderedProjects = [...projects];
+  const networkIndex = orderedProjects.findIndex((project) => project.id === "w3c-digital-network");
+  const demolaIndex = orderedProjects.findIndex((project) => project.id === "demola-adetola");
+  if (networkIndex !== -1 && demolaIndex !== -1) {
+    [orderedProjects[networkIndex], orderedProjects[demolaIndex]] = [orderedProjects[demolaIndex], orderedProjects[networkIndex]];
+  }
+
+  const filteredProjects = orderedProjects.filter((project) => {
     if (selectedProjectCategory === "all") return true;
     if (selectedProjectCategory === "web") {
       return project.category === "Personal Brand Website" || project.category === "Corporate Website";
@@ -206,9 +215,6 @@ export default function Projects() {
               <h2 className="text-3xl sm:text-4xl font-display font-bold text-white tracking-tight">
                 Featured Projects
               </h2>
-              <p className="text-muted-foreground text-sm sm:text-base mt-2">
-                Explore custom systems, websites, and community utilities in active development.
-              </p>
             </div>
 
             {/* Premium Category Filter Pills */}
@@ -359,9 +365,6 @@ export default function Projects() {
             <h2 className="text-3xl sm:text-4xl md:text-5xl font-display font-bold text-white tracking-tight animate-fade-in">
               Technology Stack
             </h2>
-            <p className="text-muted-foreground text-sm sm:text-base md:text-lg max-w-2xl mx-auto leading-relaxed">
-              The technologies, platforms, and AI-powered workflow behind every project I build.
-            </p>
           </div>
 
           {/* Carousel container */}
