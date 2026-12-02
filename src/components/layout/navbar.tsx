@@ -65,7 +65,7 @@ export function Navbar() {
     <>
       <header
         className={cn(
-          "fixed top-0 inset-x-0 z-50 transition-all duration-300 border-b",
+          "fixed top-0 inset-x-0 z-50 transition-all duration-300",
           scrolled || isOpen
             ? "bg-black/80 backdrop-blur-xl border-white/10 py-4" 
             : "bg-transparent border-transparent py-6"
