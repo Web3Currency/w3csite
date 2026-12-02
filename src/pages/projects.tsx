@@ -188,7 +188,7 @@ export default function Projects() {
               initial={{ opacity: 0, y: 15 }} 
               animate={{ opacity: 1, y: 0 }} 
               transition={{ duration: 0.6, ease: "easeOut" }}
-              className="bg-black/50 backdrop-blur-md p-6 sm:p-8 md:p-10 rounded-2xl border border-white/[0.06] shadow-2xl space-y-6"
+              className="bg-black/50 backdrop-blur-md p-6 sm:p-8 md:p-10 rounded-2xl border-0 shadow-2xl space-y-6"
             >
               <h1 className="text-3xl sm:text-5xl lg:text-6xl font-display font-black leading-tight tracking-tight text-white">
                 A look at what I build
@@ -260,7 +260,7 @@ export default function Projects() {
                   viewport={{ once: true, margin: "-50px" }}
                   transition={{ duration: 0.4 }}
                 >
-                  <GlassCard className="h-full flex flex-col justify-between overflow-hidden p-0 border border-white/5 bg-white/[0.01] hover:border-primary/20 transition-all duration-300 group">
+                  <GlassCard className="h-full flex flex-col justify-between overflow-hidden p-0 border-0 bg-white/[0.01] hover:border-primary/20 transition-all duration-300 group">
                     
                     {/* Premium Abstract Browser Mockup Placeholder */}
                     <div className="h-48 relative bg-zinc-950 flex flex-col justify-between overflow-hidden border-b border-white/[0.05]">
@@ -337,7 +337,7 @@ export default function Projects() {
                           href={project.externalLink || "/"}
                           target={project.externalLink ? "_blank" : undefined}
                           rel={project.externalLink ? "noopener noreferrer" : undefined}
-                          className="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl border border-primary/20 bg-primary/5 hover:bg-primary/10 hover:border-primary/40 text-primary text-xs font-bold uppercase tracking-wider transition-all duration-200"
+                          className="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl border-0 bg-primary/5 hover:bg-primary/10 hover:border-0 text-primary text-xs font-bold uppercase tracking-wider transition-all duration-200"
                         >
                           Visit Project
                           <ArrowRight className="w-3.5 h-3.5" />
@@ -386,7 +386,7 @@ export default function Projects() {
                     onDragEnd={handleDragEnd}
                     className="cursor-grab active:cursor-grabbing touch-pan-y"
                   >
-                    <GlassCard className="p-6 sm:p-10 border-white/10 bg-white/[0.015] hover:border-primary/20 hover:bg-white/[0.02] transition-all duration-300 relative overflow-hidden min-h-[380px] sm:min-h-[340px] flex flex-col justify-between rounded-2xl group">
+                    <GlassCard className="p-6 sm:p-10 border-0 hover:border-0 bg-white/[0.015] hover:bg-white/[0.02] transition-all duration-300 relative overflow-hidden min-h-[380px] sm:min-h-[340px] flex flex-col justify-between rounded-2xl group">
                       
                       {/* Purple accent lighting background glow */}
                       <div className="absolute top-0 right-0 w-48 h-48 bg-primary/10 rounded-full blur-[80px] pointer-events-none group-hover:bg-primary/15 transition-all duration-500" />
