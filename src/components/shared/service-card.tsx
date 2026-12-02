@@ -19,9 +19,10 @@ interface ServiceCardProps {
   benefit?: string;
   iconStyle?: React.CSSProperties;
   glassStyle?: boolean;
+  borderless?: boolean;
 }
 
-export function ServiceCard({ title, tagline, description, icon, href, ctaText = "Explore this pillar", delay = 0, whoFor, benefit, iconStyle, glassStyle = false }: ServiceCardProps) {
+export function ServiceCard({ title, tagline, description, icon, href, ctaText = "Explore this pillar", delay = 0, whoFor, benefit, iconStyle, glassStyle = false, borderless = false }: ServiceCardProps) {
   const brand = getServiceBrandColor(title);
 
   return (
@@ -31,7 +32,7 @@ export function ServiceCard({ title, tagline, description, icon, href, ctaText =
       viewport={{ once: true, margin: "-50px" }}
       transition={{ duration: 0.5, delay }}
       whileHover={{ y: -4 }}
-      className={`relative flex flex-col h-full min-w-full snap-start sm:min-w-0 group rounded-2xl bg-[#0A0A0A] border border-white/[0.06] p-8 backdrop-blur-none transition-all duration-300 hover:bg-[#0E0E0E] ${brand.twBorderHover}`}
+      className={`relative flex flex-col h-full min-w-full snap-start sm:min-w-0 group rounded-2xl bg-[#0A0A0A] ${borderless ? "border-0" : "border border-white/[0.06]"} p-8 backdrop-blur-none transition-all duration-300 hover:bg-[#0E0E0E] ${brand.twBorderHover}`}
     >
       <div className="absolute top-6 right-6 opacity-0 group-hover:opacity-100 transition-opacity duration-300" aria-hidden="true">
         <div 
@@ -72,7 +73,7 @@ export function ServiceCard({ title, tagline, description, icon, href, ctaText =
 
       <Link 
         href={href} 
-        className={`inline-flex items-center justify-center gap-2 text-sm font-bold transition-all duration-300 mt-auto w-fit px-4 py-2 rounded-full active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/40 focus-visible:ring-offset-2 focus-visible:ring-offset-black ${glassStyle ? "bg-white/[0.05] border border-white/10 text-white hover:bg-white/10" : "text-black hover:brightness-110"}`}
+        className={`inline-flex items-center justify-center gap-2 text-sm font-bold transition-all duration-300 mt-auto w-fit px-4 py-2 rounded-full active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/40 focus-visible:ring-offset-2 focus-visible:ring-offset-black ${glassStyle ? "bg-white/[0.05] border-0 text-white hover:bg-white/10" : "text-black hover:brightness-110"}`}
         style={glassStyle ? undefined : { backgroundColor: brand.hex }}
       >
         <span>{ctaText}</span>
