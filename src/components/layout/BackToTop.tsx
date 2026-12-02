@@ -41,10 +41,10 @@ export function BackToTop() {
       className={[
         "fixed right-5 bottom-5 md:right-8 md:bottom-8 z-40",
         "w-11 h-11 md:w-12 md:h-12 rounded-full",
-        "bg-primary text-black border border-primary/30 shadow-lg shadow-black/30",
+        "bg-white/10 text-white border border-white/20 backdrop-blur-xl shadow-lg shadow-black/30",
         "flex items-center justify-center",
-        "transition-all duration-300 hover:-translate-y-1 hover:bg-primary/90",
-        "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-black",
+        "transition-all duration-300 hover:-translate-y-1 hover:bg-white/20",
+        "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/70 focus-visible:ring-offset-2 focus-visible:ring-offset-black",
         visible ? "translate-y-0 opacity-100 pointer-events-auto" : "translate-y-4 opacity-0 pointer-events-none",
       ].join(" ")}
     >
