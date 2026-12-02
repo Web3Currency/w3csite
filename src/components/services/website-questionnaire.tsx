@@ -312,7 +312,7 @@ export default function WebsiteQuestionnaire() {
           <>
             <div className="flex items-center justify-between gap-4 mb-3 text-xs text-muted-foreground">
               <span>{answers.need ? `Step ${step + 1} of ${questions.length}` : "Start with your website goal"}</span>
-              <span>{answers.need ? `${progress}% complete` : "A few questions to understand your project"}</span>
+              {answers.need && <span>{`${progress}% complete`}</span>}
             </div>
             <div className="h-1 rounded-full bg-white/10 overflow-hidden mb-10">
               <motion.div
