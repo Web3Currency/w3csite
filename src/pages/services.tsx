@@ -264,6 +264,7 @@ export default function Services() {
         title={`Services | ${branding.businessName}`}
         description={`Choose a W3C service questionnaire to explain what you need. Digital Solutions helps clarify digital problems and goals; W3C DESK handles crypto P2P requests; Website Design & Development gathers website requirements; W3C Community helps people find the right learning and community path; Other services are available for common digital tasks.`}
         path="/services"
+        ogImage="/opengraph.jpeg"
         schema={servicesSchema}
       />
 
