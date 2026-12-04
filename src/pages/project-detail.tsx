@@ -12,7 +12,6 @@ import {
   ArrowRight,
   Cpu,
   Workflow,
-  Sparkles,
   Layers,
   Check,
   Calendar,
@@ -101,14 +100,6 @@ export default function ProjectDetail() {
           {/* Title & Header Info */}
           <div className="grid lg:grid-cols-12 gap-12 items-start mb-16">
             <div className="lg:col-span-7 space-y-6">
-              <div className="flex flex-wrap gap-3">
-                <span className="px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider text-primary bg-primary/10 border border-primary/20">
-                  {project.category}
-                </span>
-                <span className={`px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider border ${project.statusColorClass}`}>
-                  {project.status}
-                </span>
-              </div>
               <h1 className="text-4xl sm:text-5xl md:text-6xl font-display font-black text-white tracking-tight leading-none">
                 {project.title}
               </h1>
@@ -231,7 +222,6 @@ export default function ProjectDetail() {
               <div className="absolute top-0 right-0 w-64 h-64 bg-primary/5 rounded-full blur-3xl" />
               <div className="relative z-10 space-y-6">
                 <div className="flex items-center gap-2.5">
-                  <Sparkles className="w-5 h-5 text-primary" />
                   <span className="text-xs uppercase font-mono tracking-widest text-primary font-bold">Future Improvements</span>
                 </div>
                 <h4 className="text-2xl sm:text-3xl font-display font-bold text-white">Roadmap & Iteration Plan</h4>
