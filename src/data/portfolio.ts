@@ -158,27 +158,27 @@ export const projects: Project[] = [
     id: "demola-adetola",
     title: "Demola Adetola & Co.",
     category: "Corporate Website",
-    shortDescription: "A corporate real estate website featuring property listings and professional services, designed to help clients explore properties and contact the firm.",
-    problem: "The firm needed a professional online presence to present its real estate services and make property information easier for prospective clients to explore.",
+    shortDescription: "A corporate real estate website presenting the firm's services and properties, with a connected enquiry form and content management tools.",
+    problem: "The firm needed a professional online presence where prospective clients could explore its real estate services and property information, then make an enquiry directly.",
     role: "Website Design & Development",
-    tags: ["Corporate Website", "Real Estate", "Responsive Web Design"],
+    tags: ["Corporate Website", "Real Estate", "React", "Supabase", "Vercel"],
     status: "Completed",
     statusColorClass: "bg-emerald-500/10 text-emerald-400 border-emerald-500/20",
     colorClass: "text-emerald-400 bg-emerald-400/10",
     externalLink: "https://demolaadetola.ng",
-    overview: "W3C Digital Network developed the corporate website for Demola Adetola & Co., a real estate firm. The website presents the firm and its services, provides property discovery, and gives prospective clients a direct enquiry path.",
-    challenge: "Presenting a real estate firm’s services and property information in a clear, accessible online experience.",
-    approach: "Build a corporate real estate website with property listings, responsive navigation, and a direct route for client enquiries.",
-    solution: "A responsive corporate website for Demola Adetola & Co. featuring property listings and a direct client enquiry path.",
-    lessonsLearned: "A focused corporate website can bring service information, property discovery, and client enquiries together in one accessible place.",
-    keyHighlights: ["Corporate real estate website", "Property listings and discovery", "Responsive website experience", "Direct client enquiry path"],
+    overview: "W3C Digital Network developed the corporate website for Demola Adetola & Co., Chartered Estate Surveyors and Valuers. The site presents the firm's services and property listings, with supporting content and administration tools.",
+    challenge: "Presenting the firm's services and property information clearly while giving prospective clients a reliable way to submit enquiries.",
+    approach: "Build a responsive corporate website with property discovery, service information, and connected enquiry and administration workflows.",
+    solution: "The website includes property listings, company and service pages, insights content, an admin interface, and a contact form connected to a server-side endpoint that delivers enquiries through Resend. Email delivery depends on the deployment's Resend configuration.",
+    lessonsLearned: "A business website needs more than a polished front end: enquiry handling and content administration are part of the working service.",
+    keyHighlights: ["Corporate real estate website", "Property listings and discovery", "Connected contact form", "Administration and content tools"],
     keyFeatures: [
-      "Property listings and discovery",
-      "Responsive navigation and page layout",
-      "Direct client enquiry path"
+      "Explore property listings and the firm's professional services",
+      "Submit enquiries through the connected contact form",
+      "Manage website content and property media through the admin interface",
+      "Responsive layouts for mobile and desktop"
     ],
     relatedServices: [
       { label: "Website Design & Development", href: "/services?tab=web" }
     ]
-  },
 ];
