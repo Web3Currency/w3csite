@@ -20,7 +20,7 @@ export function Footer() {
                 className="h-[120px] md:h-24 w-auto min-w-[40px] max-w-[160px] md:max-w-[320px] object-contain transition-transform duration-300 group-hover:scale-105"
               />
             </Link>
-            <p className="text-muted-foreground text-sm leading-relaxed md:block hidden md:text-center">
+            <p className="text-muted-foreground text-sm leading-relaxed text-center md:text-left">
               Building across Web3, crypto and the digital economy through thoughtful digital experiences, platforms and tools.
             </p>
             <div className="mt-2 flex flex-row items-center justify-center gap-3 flex-nowrap md:hidden">
