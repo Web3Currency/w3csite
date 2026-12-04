@@ -29,25 +29,6 @@ import { branding } from "@/config/branding";
 import { motion, AnimatePresence } from "framer-motion";
 import { projects } from "@/data/portfolio";
 
-const getProjectImage = (id: string) => {
-  switch (id) {
-    case "w3c-digital-network":
-      return "https://i.imgur.com/by3IdeW.jpeg";
-    case "gold-marine-group":
-      return "https://i.imgur.com/qO5yasK.jpeg";
-    case "w3c-test-token-tracker":
-      return "https://i.imgur.com/LxEW3ye.jpeg";
-    case "w3c-pi-bookings":
-      return "https://i.imgur.com/UofCtfk.jpeg";
-    case "demola-adetola":
-      return "/projects/demola-adetola-preview.jpg";
-    case "ceecar":
-      return "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=800&q=80";
-    default:
-      return "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80";
-  }
-};
-
 export default function Projects() {
   const techStacks = [
     {
@@ -288,7 +269,7 @@ export default function Projects() {
                       {/* Mockup Preview Area */}
                       <div className="relative flex-1 w-full h-full overflow-hidden">
                         <img 
-                          src={getProjectImage(project.id)} 
+                          src={project.previewImage} 
                           alt={project.title} 
                           className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
                           loading="lazy"
