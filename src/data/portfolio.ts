@@ -122,36 +122,40 @@ export const projects: Project[] = [
   {
     id: "w3c-test-token-tracker",
     title: "Pi Token Explorer",
-    category: "Internal Web3 Tool",
-    shortDescription: "Discover Pi ecosystem tokens, view token details, and check liquidity in one place.",
-    problem: "Making it easier for people to discover and learn about tokens in the Pi ecosystem without jumping between different sources.",
+    category: "Web3 Data Application",
+    shortDescription: "A Pi Testnet token explorer with searchable listings, market statistics, token-level data, and liquidity-pool information.",
+    problem: "Pi Testnet token and liquidity information can be scattered across different sources, making it harder to discover projects and review their available market data.",
     role: "Product Designer & Core Developer",
-    tags: ["Pi Network", "Token Discovery", "Token Information"],
+    tags: ["Next.js", "React", "TypeScript", "Supabase", "Pi Network", "SWR"],
     status: "Prototype • Active",
     statusColorClass: "bg-blue-500/10 text-blue-400 border-blue-500/20",
     colorClass: "text-blue-400 bg-blue-400/10",
     externalLink: "https://apppitokenexplor8194.pinet.com/",
-    overview: "Pi Token Explorer brings Pi ecosystem tokens together in one place, helping users browse token projects and see useful information about each token.",
-    challenge: "Token information can be difficult to find and compare when it is spread across different places. The explorer aims to make discovery simpler and more accessible.",
-    approach: "Present token listings and relevant token information in a clear, easy-to-browse interface.",
-    solution: "A simple explorer for discovering Pi ecosystem tokens, viewing token details, and checking available liquidity information.",
-    lessonsLearned: "Clear, accessible token information helps people explore an ecosystem and understand the projects being built within it.",
+    overview: "Pi Token Explorer is a mobile-first data application for exploring tokens and Pi-based liquidity on Pi Network Testnet. It brings token discovery, market statistics, token details, and pool information into one interface.",
+    challenge: "Build a clear discovery experience over indexed Testnet data, while accounting for information that may be delayed, incomplete, or unavailable for individual tokens and pools.",
+    approach: "Use a searchable, filterable, sortable, and paginated token registry, with dedicated token and pool data views. The frontend retrieves data through Next.js API routes backed by a Supabase explorer data layer, with client-side revalidation through SWR.",
+    solution: "The application includes token listings and market overview statistics, token snapshots and metadata, liquidity-pool details and volume data, and supported Pi Browser authentication through the Pi SDK. It demonstrates the ability to build a Web3 data product that connects indexed network data, backend API routes, and a responsive discovery interface.",
+    lessonsLearned: "A useful blockchain explorer depends on presenting indexed data clearly while communicating its limits—especially when coverage, freshness, or availability varies by asset or pool.",
     keyHighlights: [
-      "Explore tokens across the Pi ecosystem",
-      "View token details",
-      "Check available liquidity information"
+      "Searchable, filterable, sortable, and paginated Pi Testnet token registry",
+      "Token-level market and metadata views",
+      "Liquidity-pool information and volume data",
+      "Supabase-backed data layer exposed through Next.js API routes",
+      "SWR client refresh and supported Pi Browser authentication"
     ],
     keyFeatures: [
-      "Browse and discover tokens in the Pi ecosystem",
-      "View useful details about listed tokens",
-      "Check available token liquidity information"
+      "Browse and refine the indexed Pi Testnet token registry",
+      "Review token prices, liquidity, market changes, and ranking data where available",
+      "View token snapshots, metadata, and supported supply, holder, trustline, or order-book fields",
+      "Explore liquidity-pool information and volume data for supported periods",
+      "Refresh client data and sign in through the Pi SDK when supported in Pi Browser"
     ],
     futureImprovements: [
-      "Adding automated SMS or email alerts for large-volume transactions",
-      "Connecting a persistent database to cache and index historical transactions"
+      "Expand historical transaction indexing and persistent data coverage",
+      "Add configurable alerts for notable token or liquidity activity"
     ],
     relatedServices: [
-      { label: "W3C Community Hub", href: "/community" },
+      { label: "Web3 Product Development", href: "/services?tab=web3" },
       { label: "Digital Consulting & Strategy", href: "/services?tab=consulting" }
     ]
   },
