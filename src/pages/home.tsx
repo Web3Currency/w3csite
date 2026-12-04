@@ -864,6 +864,13 @@ export default function Home() {
                     <div className="font-display font-bold text-white text-base leading-tight">{branding.founderName}</div>
                     <div className="text-xs text-muted-foreground font-mono mt-0.5">{branding.businessName}</div>
                   </div>
+                  <Link
+                    href="/contact"
+                    aria-label="Contact JAKE"
+                    className="shrink-0 w-9 h-9 rounded-full border border-primary/30 bg-primary/10 text-primary flex items-center justify-center hover:bg-primary/20 transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-primary"
+                  >
+                    <ArrowRight className="w-4 h-4" />
+                  </Link>
                 </div>
               </div>
               
