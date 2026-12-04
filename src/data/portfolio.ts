@@ -181,4 +181,5 @@ export const projects: Project[] = [
     relatedServices: [
       { label: "Website Design & Development", href: "/services?tab=web" }
     ]
+  }
 ];
