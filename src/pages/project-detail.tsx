@@ -414,15 +414,26 @@ export default function ProjectDetail() {
 
   const projectSchema = {
     "@context": "https://schema.org",
-    "@type": "TechArticle",
-    "headline": `${project.title} Case Study`,
+    "@type": "CreativeWork",
+    "name": `${project.title} Case Study`,
+    "headline": `${project.title} Website and Digital Project Case Study`,
     "description": project.shortDescription,
     "image": "https://web3currency.online/opengraph.jpeg",
     "url": `https://web3currency.online/projects/${project.id}`,
-    "author": {
+    "creator": {
       "@type": "Person",
       "name": branding.founderName
-    }
+    },
+    "provider": {
+      "@type": "Organization",
+      "name": branding.businessName,
+      "url": "https://web3currency.online/"
+    },
+    "about": {
+      "@type": "Thing",
+      "name": project.title
+    },
+    "keywords": [...new Set([project.title, project.category, ...project.tags, "W3C Digital Network", "website development", "case study"])].join(", ")
   };
 
   return (
