@@ -13,18 +13,15 @@ export function Footer() {
       <div className="container max-w-6xl mx-auto px-6">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-10 lg:gap-16 mb-14 md:mb-16 text-center md:text-left">
           <div className="col-span-1 md:col-span-1 text-center md:text-left">
-            <Link href="/" className="flex items-center justify-center md:justify-start gap-2 group mb-6 w-fit mx-auto md:mx-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-sm">
-              <img 
-                src="https://i.imgur.com/4toqqzS.png" 
-                alt={branding.businessName} 
-                className="h-[120px] md:h-12 w-auto min-w-[40px] max-w-[160px] object-contain transition-transform duration-300 group-hover:scale-105"
+            <Link href="/" className="flex items-center justify-center md:justify-center gap-2 group mb-6 w-fit mx-auto focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-sm">
+              <img
+                src="https://i.imgur.com/4toqqzS.png"
+                alt={branding.businessName}
+                className="h-[120px] md:h-24 w-auto min-w-[40px] max-w-[160px] md:max-w-[320px] object-contain transition-transform duration-300 group-hover:scale-105"
               />
-              <span className="hidden md:inline font-display font-bold text-xl tracking-tight text-white">
-                {branding.businessName.replace("W3C ", "")}
-              </span>
             </Link>
-            <p className="text-muted-foreground text-sm leading-relaxed md:block hidden">
-              Built around Web3, crypto and the wider digital economy.
+            <p className="text-muted-foreground text-sm leading-relaxed md:block hidden md:text-center">
+              Building across Web3, crypto and the digital economy through thoughtful digital experiences, platforms and tools.
             </p>
             <div className="mt-2 flex flex-row items-center justify-center gap-3 flex-nowrap md:hidden">
               <a href={`tel:${contact.phoneNumber}`} aria-label="Phone" className="group flex items-center justify-center text-sm text-white/80 hover:text-white transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-sm">
