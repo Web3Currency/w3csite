@@ -61,7 +61,7 @@ export default function ProjectDetail() {
     "name": `${project.title} Case Study`,
     "headline": `${project.title} Website and Digital Project Case Study`,
     "description": project.shortDescription,
-    "image": "https://web3currency.online/opengraph.jpeg",
+    "image": project.previewImage.startsWith("http") ? project.previewImage : `https://web3currency.online${project.previewImage.startsWith("/") ? "" : "/"}${project.previewImage}`,
     "url": `https://web3currency.online/projects/${project.id}`,
     "creator": {
       "@type": "Person",
@@ -85,6 +85,7 @@ export default function ProjectDetail() {
         title={`${project.title} Case Study | ${branding.businessName}`} 
         description={project.shortDescription}
         path={`/projects/${project.id}`}
+        ogImage={project.previewImage}
         schema={projectSchema}
       />
       
