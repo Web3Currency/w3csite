@@ -61,6 +61,16 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://web3currency.online/projects/demola-adetola</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://web3currency.online/projects/ceecar</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://web3currency.online/privacy</loc>
     <lastmod>2026-09-27</lastmod>
     <changefreq>yearly</changefreq>
