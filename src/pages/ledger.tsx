@@ -263,6 +263,7 @@ export default function LedgerPage() {
         title="W3C DESK Ledger" 
         description={`Verify public execution histories, trace recorded naira transactions, or direct access ${branding.founderName}'s official Web3Currency Desk.`}
         path="/ledger"
+        ogImage="/opengraph.jpeg"
         schema={ledgerSchema}
       />
       
