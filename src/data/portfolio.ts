@@ -102,16 +102,17 @@ export const projects: Project[] = [
     solution: "The site includes service pages for Asset Integrity, Rope Access, Oilfield Management, and Terminal Management; company and policy information; contact and enquiry routes; careers and academy resources; public certificate lookup with certificate details and available PDF access; and an authenticated admin area for managing certificate records. Verification and administration rely on configured server-side database access.",
     lessonsLearned: "Certificate verification needs a clear public lookup experience and controlled administrative access to certificate records.",
     keyHighlights: [
-      "Corporate website",
-      "Certificate verification system",
-      "Database integration",
-      "Mobile responsive",
-      "Professional business presentation"
+      "Company and service information",
+      "Public certificate verification",
+      "Certificate administration",
+      "Careers and academy resources",
+      "Responsive interface"
     ],
     keyFeatures: [
-      "Secure, real-time database-backed certificate verification portal",
-      "Corporate-grade responsive presentation layouts with elegant typography",
-      "Instant mobile-responsive page navigation and high-contrast tables"
+      "Public certificate lookup with certificate details and available PDF access",
+      "Authenticated administration of certificate records",
+      "Dedicated company, service, policy, careers, and academy pages",
+      "Contact and enquiry routes"
     ],
     relatedServices: [
       { label: "Website Design & Development", href: "/services?tab=web" },
