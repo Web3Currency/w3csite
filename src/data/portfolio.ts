@@ -53,15 +53,15 @@ export const projects: Project[] = [
     shortDescription: "The official digital workspace of W3C Digital Network. This project serves as the central platform for my services, community, and digital presence. It is continuously improved as I grow my skills, refine the brand, and expand what W3C offers.",
     problem: "To demonstrate operational capabilities and real-world skills transparently through a premium, high-performance web experience.",
     role: "Lead Architect, UI Designer & Core Developer",
-    tags: ["Next.js", "TypeScript", "Tailwind CSS", "Google AI Studio", "Replit", "GitHub"],
+    tags: ["React", "TypeScript", "Vite", "Tailwind CSS"],
     status: "Active • Ongoing",
     statusColorClass: "bg-purple-500/10 text-purple-400 border-purple-500/20",
     colorClass: "text-purple-400 bg-purple-400/10",
     overview: "W3C Digital Network is my flagship product. Rather than just a personal website, it stands as a living testament to modern development standards, interactive components, and digital craftsmanship. It serves as the primary portal for digital strategy, Web3 tools, and OTC desk access.",
     challenge: "Traditional portfolios feel static, empty, and fail to showcase active progress or digital workflow maturity. The challenge was building an online presence that serves as a living demonstration of modern design standards, lightning-fast rendering, and active operational capacity.",
     approach: "Design the workspace using a high-density, eye-safe grid that represents both advisory services and technical builds under one unified brand. Prioritize flawless page transitions, responsive touch targets, and clean dark-mode typography.",
-    solution: "A complete digital brand presence built on a React single-page structure. It features direct integration with communication platforms (WhatsApp) and interactive demo sections (like our live P2P settlement mockups and smart contract scanners) that prove capability through hand-crafted code components.",
-    lessonsLearned: "Web performance and transparency are active forms of user respect. Cutting down asset payloads in favor of rich, hand-crafted code components results in higher user confidence.",
+    solution: "A responsive website that brings W3C Digital Network’s brand, services, projects, and contact information together in one place. The site is actively maintained and updated as the network’s work and offerings evolve.",
+    lessonsLearned: "A portfolio should describe what the live website actually offers. Keeping the project description aligned with implemented features is essential for accuracy and trust.",
     keyHighlights: [
       "Brand strategy",
       "Modern UI/UX",
@@ -74,10 +74,6 @@ export const projects: Project[] = [
       "Real-time interactive components demonstrating technical capability",
       "Seamless responsive mobile and desktop screen adaptations",
       "Highly optimized single-page routing and fluid transition state flows"
-    ],
-    futureImprovements: [
-      "Integrating automated live service availability dashboards",
-      "Expanding the interactive showcase with Web3 simulation widgets"
     ],
     relatedServices: [
       { label: "Website Design & Development", href: "/services?tab=web" },
