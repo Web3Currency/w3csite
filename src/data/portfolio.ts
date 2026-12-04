@@ -45,7 +45,7 @@ export const projects: Project[] = [
       { label: "Website Design & Development", href: "/services?tab=web" },
       { label: "Digital Consulting & Strategy", href: "/services?tab=consulting" }
     ]
-  }
+  },
   {
     id: "w3c-digital-network",
     title: "W3C Digital Network",
