@@ -27,6 +27,7 @@ const ROUTES = [
   '/projects/w3c-digital-network',
   '/projects/gold-marine-group',
   '/projects/w3c-test-token-tracker',
+  '/projects/demola-adetola',
   '/contact',
   '/ledger',
   '/privacy',
@@ -73,7 +74,22 @@ async function run() {
     const url = `http://localhost:${PORT}${route}`;
     console.log('Rendering', url);
     await page.goto(url, { waitUntil: 'networkidle0', timeout: 30000 });
-    await new Promise((r) => setTimeout(r, 500));
+    await page.waitForFunction(() => {
+      const title = document.title.trim();
+      const description = document.querySelector('meta[name="description"]')?.getAttribute('content')?.trim();
+      const canonical = document.querySelector('link[rel="canonical"]')?.getAttribute('href');
+      return Boolean(title && description && canonical);
+    }, { timeout: 10000 });
+    if (route.startsWith('/projects/')) {
+      await page.waitForFunction(() => {
+        const schema = document.querySelector('script#json-ld-schema[type="application/ld+json"]');
+        if (!schema?.textContent) return false;
+        try {
+          const data = JSON.parse(schema.textContent);
+          return Boolean(data.name && data.description && data.url);
+        } catch { return false; }
+      }, { timeout: 10000 });
+    }
     const html = await page.content();
     await page.close();
 
@@ -88,6 +104,6 @@ async function run() {
 }
 
 run().catch((err) => {
-  console.error('Prerender failed, falling back to plain SPA:', err);
-  process.exit(0);
+  console.error('Prerender failed; failing the build rather than shipping unrendered pages:', err);
+  process.exit(1);
 });
