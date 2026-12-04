@@ -63,17 +63,16 @@ export const projects: Project[] = [
     solution: "A responsive website that brings W3C Digital Network’s brand, services, projects, and contact information together in one place. The site is actively maintained and updated as the network’s work and offerings evolve.",
     lessonsLearned: "A portfolio should describe what the live website actually offers. Keeping the project description aligned with implemented features is essential for accuracy and trust.",
     keyHighlights: [
-      "Brand strategy",
-      "Modern UI/UX",
-      "Responsive design",
-      "AI-assisted development",
-      "Continuous iteration"
+      "W3C Digital Network brand and service presentation",
+      "Project portfolio and case studies",
+      "Responsive website layout",
+      "Ongoing content and website updates"
     ],
     keyFeatures: [
-      "Modular grid layout with premium glassmorphic visual cards",
-      "Real-time interactive components demonstrating technical capability",
-      "Seamless responsive mobile and desktop screen adaptations",
-      "Highly optimized single-page routing and fluid transition state flows"
+      "Information about W3C Digital Network and its offerings",
+      "Portfolio entries describing selected projects",
+      "Navigation to relevant website sections and contact pathways",
+      "Responsive layouts for mobile and desktop"
     ],
     relatedServices: [
       { label: "Website Design & Development", href: "/services?tab=web" },
