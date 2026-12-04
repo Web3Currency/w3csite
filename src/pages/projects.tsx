@@ -129,6 +129,7 @@ export default function Projects() {
         title={`Projects | ${branding.businessName}`}
         description="Explore websites, web applications, internal W3C tools, and Web3 projects built to solve real problems and turn ideas into something useful."
         path="/projects"
+        ogImage="https://i.imgur.com/dRrJnw5.png"
         schema={portfolioSchema}
       />
       
