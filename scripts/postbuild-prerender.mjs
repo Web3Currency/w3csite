@@ -16,6 +16,10 @@ const DIST = path.join(__dirname, '..', 'dist');
 const PORT = 5005;
 
 // Only prerender canonical, indexable public routes.
+// Project routes below correspond to the current cards in src/data/portfolio.ts:
+// W3C Pi Bookings, W3C Digital Network, Gold Marine Energy Service,
+// Pi Token Explorer (legacy route ID: w3c-test-token-tracker), and
+// Demola Adetola & Co. Do not add projects that are not listed there.
 // Obsolete service/project URLs are handled by Vercel redirects and must not
 // be generated as standalone HTML pages.
 const ROUTES = [
