@@ -118,6 +118,7 @@ export default function About() {
         title="Meet JAKE | Founder of W3C Digital Network"
         description="Meet JAKE, founder of W3C Digital Network. Explore the vision, work and principles behind its crypto P2P services, digital solutions, website development and Web3 community."
         path="/about"
+        ogImage="https://i.imgur.com/cGKA8AC.png"
         schema={aboutSchema}
       />
 
