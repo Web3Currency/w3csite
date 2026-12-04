@@ -858,9 +858,9 @@ export default function Home() {
                   {cta.description}
                 </p>
                 
-                <div className="pt-6 border-t border-white/[0.06] flex flex-wrap items-center justify-center gap-4 text-center">
+                <div className="pt-6 border-t border-white/[0.06] flex items-center justify-start gap-4 text-left">
                   <FounderAvatar sizeClass="w-12 h-12" />
-                  <div className="text-center">
+                  <div className="min-w-0 flex-1 text-left">
                     <div className="font-display font-bold text-white text-base leading-tight">{branding.founderName}</div>
                     <div className="text-xs text-muted-foreground font-mono mt-0.5">{branding.businessName}</div>
                   </div>
