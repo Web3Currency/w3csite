@@ -333,15 +333,27 @@ export default function Projects() {
                       </div>
 
                       <div className="pt-4 border-t border-white/[0.04]">
-                        <a
-                          href={project.externalLink || "/"}
-                          target={project.externalLink ? "_blank" : undefined}
-                          rel={project.externalLink ? "noopener noreferrer" : undefined}
-                          className="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl border-0 bg-primary/5 hover:bg-primary/10 hover:border-0 text-primary text-xs font-bold uppercase tracking-wider transition-all duration-200"
-                        >
-                          Visit Project
-                          <ArrowRight className="w-3.5 h-3.5" />
-                        </a>
+                        <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                          <Link
+                            href={`/projects/${project.id}`}
+                            aria-label={`Read the W3C Digital Network case study for ${project.title}`}
+                            className="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl border-0 bg-primary/10 hover:bg-primary/20 text-primary text-xs font-bold uppercase tracking-wider transition-all duration-200"
+                          >
+                            W3C Case Study
+                            <ArrowRight className="w-3.5 h-3.5" />
+                          </Link>
+                          {project.externalLink && (
+                            <a
+                              href={project.externalLink}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              className="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl border border-white/10 bg-white/[0.02] hover:bg-white/[0.06] text-white/75 text-xs font-bold uppercase tracking-wider transition-all duration-200"
+                            >
+                              Live Website
+                              <ArrowRight className="w-3.5 h-3.5" />
+                            </a>
+                          )}
+                        </div>
                       </div>
                     </div>
 
