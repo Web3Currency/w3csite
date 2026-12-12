@@ -184,11 +184,6 @@ export default function Home() {
         "url": "https://web3currency.online",
         "description": branding.description,
         "legalName": branding.businessName,
-        "identifier": {
-          "@type": "PropertyValue",
-          "propertyID": "CAC",
-          "value": branding.rcNumber.replace("RC: ", "")
-        },
         "founder": {
           "@id": "https://web3currency.online/#founder"
         },
