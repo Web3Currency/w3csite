@@ -26,7 +26,7 @@ export interface Project {
 export const projects: Project[] = [
   {
     id: "w3c-pi-bookings",
-    previewImage: "https://i.imgur.com/UofCtfk.jpeg",
+    previewImage: "/images/projects/w3c-pi-bookings.jpg",
     title: "W3C Pi Bookings",
     category: "Internal Web3 Tool",
     shortDescription: "A Pi-native marketplace being developed to help clients find services, book providers, and pay with Pi.",
@@ -51,7 +51,7 @@ export const projects: Project[] = [
   },
   {
     id: "w3c-digital-network",
-    previewImage: "https://i.imgur.com/by3IdeW.jpeg",
+    previewImage: "/images/projects/w3c-digital-network.jpg",
     title: "W3C Digital Network",
     category: "Personal Brand Website",
     shortDescription: "The official digital workspace of W3C Digital Network. This project serves as the central platform for my services, community, and digital presence. It is continuously improved as I grow my skills, refine the brand, and expand what W3C offers.",
@@ -85,7 +85,7 @@ export const projects: Project[] = [
   },
   {
     id: "gold-marine-group",
-    previewImage: "https://i.imgur.com/qO5yasK.jpeg",
+    previewImage: "/images/projects/gold-marine-group.jpg",
     title: "Gold Marine Energy Service",
     category: "Corporate Website",
     shortDescription: "A corporate website project combining structured service pages, company information, career and contact sections, and a certificate-verification feature.",
@@ -121,7 +121,7 @@ export const projects: Project[] = [
   },
   {
     id: "w3c-test-token-tracker",
-    previewImage: "https://i.imgur.com/LxEW3ye.jpeg",
+    previewImage: "/images/projects/w3c-test-token-tracker.jpg",
     title: "Pi Token Explorer",
     category: "Web3 Data Application",
     shortDescription: "A Pi Testnet token explorer with searchable listings, market statistics, token-level data, and liquidity-pool information.",
@@ -162,7 +162,7 @@ export const projects: Project[] = [
   },
   {
     id: "demola-adetola",
-    previewImage: "/projects/demola-adetola-preview.jpg",
+    previewImage: "/images/projects/demola-adetola.jpg",
     title: "Demola Adetola & Co.",
     category: "Corporate Website",
     shortDescription: "A corporate real estate website presenting the firm's services and properties, with a connected enquiry form and content management tools.",
