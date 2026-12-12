@@ -171,41 +171,7 @@ export default function Terms() {
             </div>
 
             <div className="space-y-3">
-              <h2 className="text-xl font-display font-bold text-white">6. Business Registration & CAC Information</h2>
-              <p>
-                W3C Digital Network is the official business name operated by W3C. The business is registered with the Corporate Affairs Commission (CAC) in Nigeria.
-              </p>
-              <div className="rounded-xl border border-white/5 bg-white/[0.02] p-5 space-y-3">
-                <div className="grid gap-3 sm:grid-cols-2">
-                  <div>
-                    <span className="block text-xs font-mono uppercase tracking-wider text-white/40">Official business name</span>
-                    <span className="text-white font-medium">W3C Digital Network</span>
-                  </div>
-                  <div>
-                    <span className="block text-xs font-mono uppercase tracking-wider text-white/40">CAC registration number</span>
-                    <span className="text-white font-medium">RC 9579098</span>
-                  </div>
-                  <div>
-                    <span className="block text-xs font-mono uppercase tracking-wider text-white/40">Registration type</span>
-                    <span className="text-white font-medium">Business Name</span>
-                  </div>
-                  <div>
-                    <span className="block text-xs font-mono uppercase tracking-wider text-white/40">Nature of business</span>
-                    <span className="text-white font-medium">Information Service Activities</span>
-                  </div>
-                  <div>
-                    <span className="block text-xs font-mono uppercase tracking-wider text-white/40">CAC registration date</span>
-                    <span className="text-white font-medium">29 May 2026</span>
-                  </div>
-                </div>
-              </div>
-              <p>
-                W3C's community and operating history predates the CAC registration. The W3C community officially began in 2025, when the brand and its activities were already operating. On 29 May 2026, W3C Digital Network was formally registered with the CAC under the business name shown above. The 2025 date therefore refers to the start of W3C's community and operating timeline, while 29 May 2026 refers to the formal CAC registration. W3C Digital Network serves an international digital audience. The Nigerian registration identifies the business's legal registration jurisdiction; it does not limit participation in W3C's digital community, content, or non-Naira digital services. W3C DESK's fiat settlement described on this website is specifically Naira-based.
-              </p>
-            </div>
-
-            <div className="space-y-3">
-              <h2 className="text-xl font-display font-bold text-white">7. Official W3C Payment Account</h2>
+              <h2 className="text-xl font-display font-bold text-white">6. Official W3C Payment Account</h2>
               <p>
                 For W3C DESK transactions, the following is the official W3C payment account used for customer fiat payments. The same account is used when customers pay W3C to buy cryptocurrency and when W3C pays customers who sell cryptocurrency to W3C.
               </p>
@@ -234,7 +200,7 @@ export default function Terms() {
             </div>
 
             <div className="space-y-3">
-              <h2 className="text-xl font-display font-bold text-white">8. Official Communication & Anti-Impersonation</h2>
+              <h2 className="text-xl font-display font-bold text-white">7. Official Communication & Anti-Impersonation</h2>
               <p>
                 W3C Digital Network uses official communication channels to handle services, transactions, and community activity. The current official contact directory is maintained on the Contact page of this website. Customers should use that page to verify the correct W3C channel before sending money or cryptocurrency.
               </p>
@@ -247,21 +213,21 @@ export default function Terms() {
             </div>
 
             <div className="space-y-3">
-              <h2 className="text-xl font-display font-bold text-white">9. Limitation of Liability</h2>
+              <h2 className="text-xl font-display font-bold text-white">8. Limitation of Liability</h2>
               <p>
                 Under no circumstances shall W3C Digital Network, Web3 Currency, or its founder JAKE be liable for any indirect, incidental, special, or consequential damages resulting from network congestion, system failures, third-party wallet exploits, or blockchain software bugs.
               </p>
             </div>
 
             <div className="space-y-3">
-              <h2 className="text-xl font-display font-bold text-white">10. Governing Law</h2>
+              <h2 className="text-xl font-display font-bold text-white">9. Governing Law</h2>
               <p>
                 These Terms of Service are governed by and construed in accordance with the laws of Nigeria, and disputes arising under these Terms are subject to the jurisdiction of the competent courts of Nigeria.
               </p>
             </div>
 
             <div className="space-y-3">
-              <h2 className="text-xl font-display font-bold text-white">11. Contact Details</h2>
+              <h2 className="text-xl font-display font-bold text-white">10. Contact Details</h2>
               <p>
                 For further clarification or legal inquiries, reach out to us at:
               </p>
