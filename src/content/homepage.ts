@@ -128,7 +128,7 @@ export const homepageContent: HomepageContent = {
       {
         title: "Other Services",
         tagline: "Need something else? Ask about it.",
-        description: "From CAC business name registration and domain or hosting setup to business email, logo and brand identity, Google Business Profile, or another digital task, you can make an inquiry here.",
+        description: "From domain and hosting setup to business email, logo and brand identity, Google Business Profile, or another digital task, you can make an inquiry here.",
         ctaText: "Explore Other Services",
         href: "/services?tab=others",
         delay: 0.5,
@@ -140,7 +140,7 @@ export const homepageContent: HomepageContent = {
   },
   trust: {
     title: "Why People Trust W3C",
-    description: "Here is exactly what you can expect when working with me, backed by verified numbers and official registration.",
+    description: "Here is what you can expect when working with me, backed by a transparent track record, direct communication, and practical support.",
     metrics: {
       totalVolume: metrics.totalVolume,
       avgMonthly: metrics.avgMonthlyVolume,
@@ -149,9 +149,9 @@ export const homepageContent: HomepageContent = {
     pillars: [
       {
         iconName: "shield",
-        pillar: "Registered Business",
-        meaning: "You are dealing with an official entity, not an anonymous internet profile.",
-        badge: branding.rcNumber
+        pillar: "Direct Founder Access",
+        meaning: "You communicate directly with JAKE throughout your project or service request.",
+        fact: "Clear communication from the first conversation"
       },
       {
         iconName: "wallet",
