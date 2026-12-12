@@ -37,16 +37,6 @@ export const faqs: FAQItem[] = [
       url: "/contact"
     }
   },
-  {
-    category: "about",
-    q: "Is W3C Digital Network a registered business?",
-    a: "Yes. W3C Digital Network is registered with the Corporate Affairs Commission (CAC) in Nigeria. RC: 9579098.",
-    action: {
-      label: "View Services",
-      url: "/services"
-    }
-  },
-
   // WEB DEVELOPMENT
   {
     category: "web-dev",
@@ -150,8 +140,8 @@ export const faqs: FAQItem[] = [
   },
   {
     category: "p2p",
-    q: "Is the P2P desk secure and registered?",
-    a: `Yes. ${branding.businessName} is an officially registered business (${branding.rcNumber}), with a clean operational record, substantial total peer-to-peer volume, and consistent daily liquidity.`,
+    q: "How does W3C DESK handle P2P requests?",
+    a: "Each request is handled through direct communication. Confirm the official contact channel, review the transaction details and payment instructions carefully, and verify settlement before considering a trade complete.",
     action: {
       label: "Start a Trade Request",
       url: "/services?tab=desk"
