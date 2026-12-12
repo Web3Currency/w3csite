@@ -262,7 +262,7 @@ export default function Services() {
     <PageTransition>
       <SEO
         title={`Services | ${branding.businessName}`}
-        description={`Choose a W3C service questionnaire to explain what you need. Digital Solutions helps clarify digital problems and goals; W3C DESK handles crypto P2P requests; Website Design & Development gathers website requirements; W3C Community helps people find the right learning and community path; Other services are available for common digital tasks.`}
+        description={`Explore W3C Digital Network services: practical digital solutions, website design and development, crypto P2P requests through W3C DESK, community access, and supporting digital services such as domain setup, business email, and brand identity.`}
         path="/services"
         ogImage="/opengraph.jpeg"
         schema={servicesSchema}
