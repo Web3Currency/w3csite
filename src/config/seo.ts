@@ -23,12 +23,12 @@ export interface SEOConfig {
 export const seo: SEOConfig = {
   default: {
     title: "W3C Digital Network",
-    description: "Practical digital solutions built around your needs. Digital Solutions, crypto P2P services through W3C DESK, website development, and a Web3 community.",
-    keywords: ["Web3", "Crypto P2P", "W3C DESK", "Web Development", "AI Development", "Digital Solutions", "JAKE", "W3C"]
+    description: "Practical digital services from JAKE: website design and development, digital solutions, crypto P2P through W3C DESK, and a Web3 community.",
+    keywords: ["Web3", "Crypto P2P", "W3C DESK", "Website Design", "Web Development", "AI Tools", "Digital Solutions", "JAKE", "W3C"]
   },
   home: {
     title: "W3C Digital Network",
-    description: "Practical digital solutions built around your needs. Digital Solutions, direct crypto P2P buying and selling through W3C DESK, AI-powered web development, and a Web3 community."
+    description: "Practical digital services from JAKE, including website design and development, digital solutions, direct crypto P2P through W3C DESK, and a Web3 community."
   },
   about: {
     title: "About JAKE | W3C Digital Network",
@@ -36,7 +36,7 @@ export const seo: SEOConfig = {
   },
   services: {
     title: "Services | W3C Digital Network",
-    description: "Digital Solutions, direct crypto P2P buying and selling through W3C DESK, AI-powered web development, and a Web3 community, all delivered personally by JAKE."
+    description: "Explore W3C Digital Network services: practical digital solutions, website design and development, crypto P2P through W3C DESK, and a Web3 learning community."
   },
   projects: {
     title: "Projects & Outcomes | W3C Digital Network",
