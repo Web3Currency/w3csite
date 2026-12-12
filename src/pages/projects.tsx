@@ -5,6 +5,7 @@ import { MotionGlassCard, GlassCard } from "@/components/shared/glass-card";
 import { Link } from "wouter";
 import { 
   ArrowRight, 
+  ArrowUpRight, 
   CheckCircle2, 
   Layers, 
   Laptop, 
@@ -242,103 +243,63 @@ export default function Projects() {
                   viewport={{ once: true, margin: "-50px" }}
                   transition={{ duration: 0.4 }}
                 >
-                  <GlassCard className="h-full flex flex-col justify-between overflow-hidden p-0 border-0 bg-white/[0.01] hover:border-primary/20 transition-all duration-300 group">
-                    
-                    {/* Premium Abstract Browser Mockup Placeholder */}
-                    <div className="h-48 relative bg-zinc-950 flex flex-col justify-between overflow-hidden border-b border-white/[0.05]">
-                      {/* Browser Header */}
-                      <div className="bg-zinc-900/80 px-4 py-2 border-b border-white/5 flex items-center justify-between shrink-0">
-                        <div className="flex gap-1.5">
-                          <span className="w-2 h-2 rounded-full bg-red-500/60 inline-block" />
-                          <span className="w-2 h-2 rounded-full bg-yellow-500/60 inline-block" />
-                          <span className="w-2 h-2 rounded-full bg-green-500/60 inline-block" />
-                        </div>
-                        <div className="bg-black/40 border border-white/[0.04] rounded px-3 py-0.5 text-[9px] text-white/40 font-mono flex items-center gap-1">
-                          <span className="text-primary">●</span>
-                          <span>
-                            {project.id === "w3c-digital-network" && "web3currency.online"}
-                            {project.id === "gold-marine-group" && "goldmarinegroup.com"}
-                            {project.id === "w3c-test-token-tracker" && "apppitokenexplor8194.pinet.com"}
-                        {project.id === "w3c-pi-bookings" && "app.web3currency.online"}
-                            {project.id === "ceecar" && "t.me/ceecarbot"}
-                            {project.id === "demola-adetola" && "demolaadetola.ng"}
-                          </span>
-                        </div>
-                        <div className="w-6 shrink-0" />
-                      </div>
-
-                      {/* Mockup Preview Area */}
-                      <div className="relative flex-1 w-full h-full overflow-hidden">
-                        <img 
-                          src={project.previewImage} 
-                          alt={project.title} 
-                          className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
-                          loading="lazy"
-                        />
-                        <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/10 to-transparent pointer-events-none" />
-                        
-                      </div>
+                  <GlassCard className="h-full flex flex-col overflow-hidden p-0 border border-white/[0.08] bg-[#0d0d0f] hover:border-white/[0.16] transition-all duration-300 group rounded-[1.5rem]">
+                    {/* Project preview with discreet case-study status link */}
+                    <div className="relative h-48 sm:h-56 overflow-hidden bg-zinc-950">
+                      <img
+                        src={project.previewImage}
+                        alt={project.title}
+                        className="w-full h-full object-cover object-top group-hover:scale-[1.03] transition-transform duration-500"
+                        loading="lazy"
+                      />
+                      <div className="absolute inset-0 bg-gradient-to-t from-black/45 via-transparent to-transparent pointer-events-none" />
+                      <Link
+                        href={`/projects/${project.id}`}
+                        aria-label={`Open the case study for ${project.title}`}
+                        title={`Explore ${project.title} case study`}
+                        className={`absolute bottom-3 right-3 z-10 text-[10px] font-mono uppercase border px-2.5 py-1 rounded-full font-bold shrink-0 transition-opacity duration-200 hover:opacity-80 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/70 focus-visible:ring-offset-2 focus-visible:ring-offset-black ${project.statusColorClass}`}
+                      >
+                        {project.status}
+                      </Link>
                     </div>
 
-                    {/* Details */}
-                    <div className="p-6 space-y-4 flex-1 flex flex-col justify-between">
+                    {/* Project details */}
+                    <div className="p-6 flex-1 flex flex-col gap-5">
                       <div className="space-y-3">
-                        <div className="flex items-center justify-between gap-2">
-                          <span className="text-[10px] font-mono text-primary font-bold uppercase tracking-wider">
-                            {project.category}
-                          </span>
-                          <span className={`text-[10px] font-mono uppercase border px-2.5 py-0.5 rounded-full font-bold shrink-0 ${project.statusColorClass}`}>
-                            {project.status}
-                          </span>
-                        </div>
-                        
-                        <h3 className="font-display font-bold text-white text-xl group-hover:text-primary transition-colors">
+                        <h3 className="font-display font-bold text-white text-xl sm:text-2xl tracking-tight">
                           {project.title}
                         </h3>
-                        
-                        <p className="text-xs sm:text-sm text-muted-foreground leading-relaxed line-clamp-3">
+                        <p className="text-sm sm:text-base text-muted-foreground leading-relaxed line-clamp-3">
                           {project.shortDescription}
                         </p>
-
-                        <div className="pt-3 border-t border-white/[0.04] space-y-2">
-                          <h4 className="text-[10px] font-mono text-white/40 uppercase tracking-widest font-bold">Core Features</h4>
-                          <ul className="space-y-1.5">
-                            {project.keyFeatures.slice(0, 3).map((feat, fIdx) => (
-                              <li key={fIdx} className="flex items-start gap-2 text-xs text-white/80">
-                                <span className="text-primary font-bold shrink-0">✓</span>
-                                <span className="leading-relaxed">{feat}</span>
-                              </li>
-                            ))}
-                          </ul>
-                        </div>
-
                       </div>
 
-                      <div className="pt-4 border-t border-white/[0.04]">
-                        <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
-                          <Link
-                            href={`/projects/${project.id}`}
-                            aria-label={`Read the W3C Digital Network case study for ${project.title}`}
-                            className="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl border-0 bg-primary/10 hover:bg-primary/20 text-primary text-xs font-bold uppercase tracking-wider transition-all duration-200"
-                          >
-                            W3C Case Study
-                            <ArrowRight className="w-3.5 h-3.5" />
-                          </Link>
-                          {project.externalLink && (
-                            <a
-                              href={project.externalLink}
-                              target="_blank"
-                              rel="noopener noreferrer"
-                              className="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl border border-white/10 bg-white/[0.02] hover:bg-white/[0.06] text-white/75 text-xs font-bold uppercase tracking-wider transition-all duration-200"
+                      <div className="mt-auto flex items-end justify-between gap-4">
+                        <div className="flex flex-wrap gap-1.5 min-w-0">
+                          {project.tags.map((tag) => (
+                            <span
+                              key={tag}
+                              className="text-[10px] sm:text-xs font-mono uppercase text-white/75 bg-white/[0.07] border border-white/[0.06] px-2.5 py-1 rounded-full"
                             >
-                              Live Website
-                              <ArrowRight className="w-3.5 h-3.5" />
-                            </a>
-                          )}
+                              {tag}
+                            </span>
+                          ))}
                         </div>
+
+                        {project.externalLink && (
+                          <a
+                            href={project.externalLink}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            aria-label={`Visit ${project.title}`}
+                            title={`Visit ${project.title}`}
+                            className="w-11 h-11 rounded-full bg-white/[0.07] hover:bg-white/[0.13] text-white/75 hover:text-white flex items-center justify-center transition-colors duration-200 shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/70"
+                          >
+                            <ArrowUpRight className="w-5 h-5" />
+                          </a>
+                        )}
                       </div>
                     </div>
-
                   </GlassCard>
                 </motion.div>
               ))}
