@@ -43,6 +43,7 @@ export default function Home() {
 
   const testimonialsScrollRef = useRef<HTMLDivElement>(null);
   const [activeTestimonial, setActiveTestimonial] = useState(0);
+  const [isTestimonialPaused, setIsTestimonialPaused] = useState(false);
   const [reviews, setReviews] = useState<TheReviewsReview[]>([]);
   const [reviewsLoading, setReviewsLoading] = useState(true);
   const [reviewsError, setReviewsError] = useState(false);
@@ -99,14 +100,14 @@ export default function Home() {
 
   useEffect(() => {
     const container = testimonialsScrollRef.current;
-    if (!container || reviews.length < 2) return;
+    if (!container || reviews.length < 2 || isTestimonialPaused) return;
     const interval = window.setInterval(() => {
       const step = getTestimonialStep();
       if (!step) return;
       container.scrollTo({ left: (activeTestimonial + 1) * step, behavior: "smooth" });
     }, 4000);
     return () => window.clearInterval(interval);
-  }, [activeTestimonial, reviews.length]);
+  }, [activeTestimonial, isTestimonialPaused, reviews.length]);
 
   // Keep enough leading cards in the track for a seamless reset on wide screens.
   const carouselReviews = reviews.length > 1
@@ -588,6 +589,13 @@ export default function Home() {
                 <div
                   ref={testimonialsScrollRef}
                   onScroll={handleTestimonialsScroll}
+                  onMouseEnter={() => setIsTestimonialPaused(true)}
+                  onMouseLeave={() => setIsTestimonialPaused(false)}
+                  onMouseDown={() => setIsTestimonialPaused(true)}
+                  onMouseUp={() => setIsTestimonialPaused(false)}
+                  onTouchStart={() => setIsTestimonialPaused(true)}
+                  onTouchEnd={() => setIsTestimonialPaused(false)}
+                  onTouchCancel={() => setIsTestimonialPaused(false)}
                   className="flex w-full overflow-x-auto snap-x snap-mandatory gap-4 touch-pan-x scrollbar-hide"
                   style={{ scrollbarWidth: "none" }}
                 >
