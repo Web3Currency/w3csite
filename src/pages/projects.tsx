@@ -19,6 +19,7 @@ import {
   Glasses, 
   Workflow, 
   FolderGit2,
+  Github,
   FileCode,
   LineChart,
   ChevronLeft,
@@ -286,18 +287,30 @@ export default function Projects() {
                           ))}
                         </div>
 
-                        {project.externalLink && (
+                        <div className="flex items-center gap-2 shrink-0">
                           <a
-                            href={project.externalLink}
+                            href="https://github.com/Web3Currency"
                             target="_blank"
                             rel="noopener noreferrer"
-                            aria-label={`Visit ${project.title}`}
-                            title={`Visit ${project.title}`}
-                            className="w-11 h-11 rounded-full bg-white/[0.07] hover:bg-white/[0.13] text-white/75 hover:text-white flex items-center justify-center transition-colors duration-200 shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/70"
+                            aria-label={`View Web3Currency GitHub for ${project.title}`}
+                            title="View Web3Currency on GitHub"
+                            className="w-11 h-11 rounded-full bg-white/[0.07] hover:bg-white/[0.13] text-white/75 hover:text-white flex items-center justify-center transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/70"
                           >
-                            <ArrowUpRight className="w-5 h-5" />
+                            <Github className="w-5 h-5" />
                           </a>
-                        )}
+                          {project.externalLink && (
+                            <a
+                              href={project.externalLink}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              aria-label={`Visit ${project.title}`}
+                              title={`Visit ${project.title}`}
+                              className="w-11 h-11 rounded-full bg-white/[0.07] hover:bg-white/[0.13] text-white/75 hover:text-white flex items-center justify-center transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/70"
+                            >
+                              <ArrowUpRight className="w-5 h-5" />
+                            </a>
+                          )}
+                        </div>
                       </div>
                     </div>
                   </GlassCard>
