@@ -28,24 +28,6 @@ interface TheReviewsReview {
   url?: string;
 }
 
-const getProjectImage = (id: string) => {
-  switch (id) {
-    case "w3c-digital-network":
-      return "https://i.imgur.com/by3ldeW.jpeg";
-    case "gold-marine-group":
-      return "https://i.imgur.com/qO5yasK.jpeg";
-    case "w3c-test-token-tracker":
-      return "https://i.imgur.com/oFxxGhs.jpeg";
-    case "w3c-pi-bookings":
-      return "https://i.imgur.com/UofCtfk.jpeg";
-    case "demola-adetola":
-      return "/projects/demola-adetola-preview.jpg";
-    default:
-      return "";
-  }
-};
-
-
 const metricCardEntrances = [
   { opacity: 0, x: -110, y: -28, rotate: -5, scale: 0.9, filter: "blur(7px)" },
   { opacity: 0, x: 110, y: 28, rotate: 5, scale: 0.9, filter: "blur(7px)" },
@@ -524,7 +506,7 @@ export default function Home() {
                   {/* Mockup Preview Area */}
                   <div className="relative flex-1 w-full h-full overflow-hidden">
                     <img 
-                      src={getProjectImage(project.id)} 
+                      src={project.previewImage} 
                       alt={project.title} 
                       className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
                       loading="lazy"
