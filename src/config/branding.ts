@@ -10,8 +10,6 @@ export interface BrandingConfig {
   founderImage: string;
   tagline: string;
   description: string;
-  rcNumber: string;
-  cacStatus: string;
   shortBio: string;
   longBioParagraphs: string[];
   mission: string;
@@ -26,8 +24,6 @@ export const branding: BrandingConfig = {
   founderImage: "https://i.imgur.com/9q4rYyq.png",
   tagline: "",
   description: "Practical digital solutions built around your needs. Digital Solutions, crypto P2P services through W3C DESK, website development, and a Web3 community.",
-  rcNumber: "RC: 9579098",
-  cacStatus: "2026",
   shortBio: "I created W3C Digital Network as one place where I can bring together everything I do in the digital space. Over the years, I have helped people through crypto P2P transactions, built a growing Web3 community, developed modern websites using AI-powered workflows, and provided practical digital guidance.",
   longBioParagraphs: [
     "My path in the digital space did not begin in a corporate boardroom. It started on the ground, connecting directly with people who needed practical answers in a rapidly changing technical landscape.",
