@@ -132,11 +132,6 @@ export const servicesContent: ServicesContent = {
     description: "These smaller services often come up naturally during our web design or Digital Solutions discussions. I can take care of them for you to save you time.",
     list: [
       {
-        iconName: "building",
-        title: "CAC Business Name Registration",
-        body: "I'll handle the paperwork to get your business name officially registered with the Corporate Affairs Commission."
-      },
-      {
         iconName: "globe",
         title: "Domain & Hosting",
         body: "I can help you choose, purchase, and set up the domain and hosting your website needs."
@@ -171,8 +166,8 @@ export const servicesContent: ServicesContent = {
         body: "Every service is delivered directly by JAKE."
       },
       {
-        title: "CAC Registered",
-        body: "W3C Digital Network is a registered business in Nigeria."
+        title: "Clear Communication",
+        body: "Every project begins with clear expectations, direct communication, and an agreed scope."
       },
       {
         title: "WhatsApp Business",
