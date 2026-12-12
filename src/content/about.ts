@@ -95,7 +95,7 @@ export const aboutContent: AboutContent = {
   achievementsHeader: {
     title: "A Verified Infrastructure for Ambitious Minds",
     paragraphs: [
-      `Today, W3C Digital Network is an officially registered business (${branding.rcNumber}) built on a foundation of verified achievements. It serves independent creators, modern businesses, and people who use our digital services and value clear communication over corporate talk.`,
+      `Today, W3C Digital Network is a growing digital services brand and community built on practical work, verified achievements, and direct relationships. It serves independent creators, modern businesses, and people who value clear communication over corporate talk.`,
       "In 2026 alone, our systems successfully processed over ₦35M+ in total peer-to-peer volume, maintaining an average of ₦7M+ monthly and ₦233K+ in daily transactions. These figures describe W3C's recorded P2P activity; they are not a promise of future transaction volume, returns, or investment performance."
     ]
   },
