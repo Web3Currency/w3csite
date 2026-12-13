@@ -122,17 +122,25 @@ export default function About() {
 
       {/* Founder introduction */}
       <section className="relative pt-32 pb-24 md:pt-40 md:pb-32 overflow-hidden bg-black border-b border-white/[0.08]">
-        <div className="absolute inset-0 z-0 pointer-events-none select-none flex items-center justify-center overflow-hidden">
+        <div className="absolute inset-0 z-0 pointer-events-none select-none overflow-hidden">
+          {/* Fill the wide hero with an enlarged, softened version of the portrait. */}
+          <img
+            src="https://i.imgur.com/cGKA8AC.png"
+            alt=""
+            aria-hidden="true"
+            className="absolute inset-0 w-full h-full object-cover object-[center_25%] scale-110 blur-2xl opacity-55"
+          />
+          {/* Keep the complete original portrait visible above the expanded backdrop. */}
           <motion.img
             src="https://i.imgur.com/cGKA8AC.png"
             alt="JAKE"
-            initial={{ opacity: 0, y: 14 }}
-            animate={{ opacity: 0.55, y: 0 }}
+            initial={{ opacity: 0, scale: 1.025 }}
+            animate={{ opacity: 1, scale: 1 }}
             transition={{ duration: 1.1, ease: "easeOut" }}
-            className="w-full h-full object-contain object-center"
+            className="absolute inset-0 w-full h-full object-contain object-center"
           />
           <div className="absolute inset-0 bg-gradient-to-b from-black/45 via-black/15 to-black" />
-          <div className="absolute inset-0 bg-gradient-to-r from-black/65 via-transparent to-black/65" />
+          <div className="absolute inset-0 bg-gradient-to-r from-black/45 via-transparent to-black/45" />
         </div>
 
         <div className="site-container relative z-10">
