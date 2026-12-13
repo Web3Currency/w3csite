@@ -92,7 +92,6 @@ export default function About() {
 
   const sections = [
     {
-      eyebrow: "THE PERSON BEHIND THE NETWORK",
       title: "A creative approach to technology.",
       paragraphs: [
         "My background in visual creativity shaped how I approach ideas, design and problem-solving. Over time, that interest expanded into technology, cryptocurrency, Web3 and artificial intelligence.",
@@ -101,7 +100,6 @@ export default function About() {
       background: "bg-zinc-950",
     },
     {
-      eyebrow: "THE VISION",
       title: "Why I built W3C.",
       paragraphs: [
         "The digital world offers enormous opportunities, but finding reliable services, useful tools and clear guidance is not always straightforward.",
@@ -147,13 +145,7 @@ export default function About() {
             <h1 className="text-5xl sm:text-6xl lg:text-8xl font-display font-bold leading-[1.05] tracking-tight text-white">
               {branding.founderName}
             </h1>
-            <p className="mt-5 text-base sm:text-lg uppercase tracking-[0.16em] text-white/65">
-              Founder, {branding.businessName}
-            </p>
             <div className="h-1 w-12 bg-primary mx-auto my-8 rounded-full" />
-            <h2 className="text-3xl sm:text-4xl md:text-5xl font-display font-semibold leading-tight tracking-tight text-white">
-              Ideas into practical digital solutions.
-            </h2>
             <p className="mt-7 text-base sm:text-lg md:text-xl text-white/75 leading-relaxed max-w-3xl mx-auto">
               I work across technology, digital services, crypto, Web3 and creative projects. W3C Digital Network is where these interests come together through practical products, services and communities.
             </p>
@@ -172,9 +164,6 @@ export default function About() {
               transition={{ duration: 0.6 }}
               className="max-w-4xl mx-auto"
             >
-              <span className="text-xs uppercase tracking-[0.18em] font-mono font-semibold text-primary block mb-5">
-                {section.eyebrow}
-              </span>
               <h2 className="text-3xl sm:text-4xl md:text-5xl font-display font-bold text-white tracking-tight mb-8">
                 {section.title}
               </h2>
@@ -196,9 +185,6 @@ export default function About() {
             transition={{ duration: 0.6 }}
             className="max-w-3xl mb-12"
           >
-            <span className="text-xs uppercase tracking-[0.18em] font-mono font-semibold text-primary block mb-5">
-              THE WORK
-            </span>
             <h2 className="text-3xl sm:text-4xl md:text-5xl font-display font-bold text-white tracking-tight">
               Different disciplines. One direction.
             </h2>
@@ -242,9 +228,6 @@ export default function About() {
             transition={{ duration: 0.6 }}
             className="max-w-4xl mx-auto mb-12"
           >
-            <span className="text-xs uppercase tracking-[0.18em] font-mono font-semibold text-primary block mb-5">
-              THE APPROACH
-            </span>
             <h2 className="text-3xl sm:text-4xl md:text-5xl font-display font-bold text-white tracking-tight">
               Useful work. Clear communication. Trust.
             </h2>
@@ -291,9 +274,6 @@ export default function About() {
             transition={{ duration: 0.6 }}
             className="max-w-4xl mx-auto"
           >
-            <span className="text-xs uppercase tracking-[0.18em] font-mono font-semibold text-primary block mb-5">
-              LOOKING AHEAD
-            </span>
             <h2 className="text-3xl sm:text-4xl md:text-5xl font-display font-bold text-white tracking-tight mb-8">
               Building with purpose.
             </h2>
