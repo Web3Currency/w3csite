@@ -122,14 +122,17 @@ export default function About() {
 
       {/* Founder introduction */}
       <section className="relative pt-32 pb-24 md:pt-40 md:pb-32 overflow-hidden bg-black border-b border-white/[0.08]">
-        <div className="absolute inset-0 z-0 pointer-events-none select-none">
-          <img
+        <div className="absolute inset-0 z-0 pointer-events-none select-none flex items-center justify-center overflow-hidden">
+          <motion.img
             src="https://i.imgur.com/cGKA8AC.png"
             alt="JAKE"
-            className="w-full h-full object-cover object-center opacity-45 md:opacity-55"
+            initial={{ opacity: 0, y: 14 }}
+            animate={{ opacity: 0.55, y: 0 }}
+            transition={{ duration: 1.1, ease: "easeOut" }}
+            className="w-full h-full object-contain object-center"
           />
-          <div className="absolute inset-0 bg-gradient-to-b from-black/60 via-black/20 to-black" />
-          <div className="absolute inset-0 bg-gradient-to-r from-black/80 via-transparent to-black/80" />
+          <div className="absolute inset-0 bg-gradient-to-b from-black/45 via-black/15 to-black" />
+          <div className="absolute inset-0 bg-gradient-to-r from-black/65 via-transparent to-black/65" />
         </div>
 
         <div className="site-container relative z-10">
@@ -155,7 +158,7 @@ export default function About() {
 
       {/* Background and vision */}
       {sections.map((section, index) => (
-        <section key={section.eyebrow} className={`py-20 md:py-24 ${section.background} border-b border-white/[0.08]`}>
+        <section key={section.title} className={`py-20 md:py-24 ${section.background} border-b border-white/[0.08]`}>
           <div className="site-container">
             <motion.div
               initial={{ opacity: 0, y: 20 }}
