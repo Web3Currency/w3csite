@@ -45,7 +45,7 @@ export interface AboutContent {
 
 export const aboutContent: AboutContent = {
   hero: {
-    title: "Why Should You Trust JAKE With Your Project?",
+    title: "Why Should You Trust JA₭Ξ With Your Project?",
     description: "When choosing someone to build your website, secure your crypto trades, or guide your digital strategy, you aren't just choosing a network. You are choosing the person behind it. Let's look past the corporate summaries and explore exactly who I am, why I built W3C Digital Network, and how I work."
   },
   journey: {
