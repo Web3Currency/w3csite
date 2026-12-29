@@ -77,7 +77,7 @@ export const communityContent: CommunityContent = {
     items: [
       "Vetted for builders, traders & founders",
       "Daily market alpha & testnet alerts",
-      "Direct access to JAKE for guidance"
+      "Direct access to JA₭Ξ for guidance"
     ],
     footerLeft: "Invite / application only",
     footerRight: branding.rcNumber
