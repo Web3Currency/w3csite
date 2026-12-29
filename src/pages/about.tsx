@@ -113,8 +113,8 @@ export default function About() {
   return (
     <PageTransition>
       <SEO
-        title="Meet JAKE | Founder of W3C Digital Network"
-        description="Meet JAKE, founder of W3C Digital Network. Explore the vision, work and principles behind its crypto P2P services, digital solutions, website development and Web3 community."
+        title="Meet JA₭Ξ | Founder of W3C Digital Network"
+        description="Meet JA₭Ξ, founder of W3C Digital Network. Explore the vision, work and principles behind its crypto P2P services, digital solutions, website development and Web3 community."
         path="/about"
         ogImage="https://i.imgur.com/cGKA8AC.png"
         schema={aboutSchema}
@@ -181,7 +181,7 @@ export default function About() {
               />
               <motion.img
                 src="https://i.imgur.com/cGKA8AC.png"
-                alt="JAKE, founder of W3C Digital Network"
+                alt="JA₭Ξ, founder of W3C Digital Network"
                 initial={{ opacity: 0, scale: 1.025 }}
                 whileInView={{ opacity: 1, scale: 1 }}
                 viewport={{ once: true }}
