@@ -823,7 +823,7 @@ export default function Home() {
                 </div>
                 <Link
                   href="/contact"
-                  aria-label="Contact JAKE"
+                  aria-label="Contact JA₭Ξ"
                   className="shrink-0 w-9 h-9 rounded-full border border-primary/30 bg-primary/10 text-primary flex items-center justify-center hover:bg-primary/20 transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-primary"
                 >
                   <ArrowRight className="w-4 h-4" />
@@ -851,7 +851,7 @@ export default function Home() {
                   </div>
                   <Link
                     href="/contact"
-                    aria-label="Contact JAKE"
+                    aria-label="Contact JA₭Ξ"
                     className="shrink-0 w-9 h-9 rounded-full border border-primary/30 bg-primary/10 text-primary flex items-center justify-center hover:bg-primary/20 transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-primary"
                   >
                     <ArrowRight className="w-4 h-4" />
