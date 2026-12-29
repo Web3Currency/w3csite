@@ -23,16 +23,16 @@ export interface SEOConfig {
 export const seo: SEOConfig = {
   default: {
     title: "W3C Digital Network",
-    description: "Practical digital services from JA₭Ξ: website design and development, digital solutions, crypto P2P through W3C DESK, and a Web3 community.",
+    description: "W3C Digital Network, founded by JA₭Ξ (0xjake8), delivers practical web development, Pi Network ecosystem apps, AI digital solutions, and verified P2P crypto services via W3C DESK.",
     keywords: ["Web3", "Crypto P2P", "W3C DESK", "Website Design", "Web Development", "AI Tools", "Digital Solutions", "JA₭Ξ", "W3C"]
   },
   home: {
     title: "W3C Digital Network",
-    description: "Practical digital services from JA₭Ξ, including website design and development, digital solutions, direct crypto P2P through W3C DESK, and a Web3 community."
+    description: "W3C Digital Network, founded by JA₭Ξ (0xjake8), delivers practical web development, Pi Network ecosystem apps, AI digital solutions, and verified P2P crypto services via W3C DESK."
   },
   about: {
     title: "About JA₭Ξ | W3C Digital Network",
-    description: "The story, principles, and verified track record behind JA₭Ξ and W3C Digital Network."
+    description: "Meet JA₭Ξ (0xjake8), founder of W3C Digital Network (RC: 9579098)—a Nigerian web developer, Web3 builder, and digital educator focused on accessible tech and transparent execution."
   },
   services: {
     title: "Services | W3C Digital Network",

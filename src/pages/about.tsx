@@ -114,7 +114,7 @@ export default function About() {
     <PageTransition>
       <SEO
         title="Meet JA₭Ξ | Founder of W3C Digital Network"
-        description="Meet JA₭Ξ, founder of W3C Digital Network. Explore the vision, work and principles behind its crypto P2P services, digital solutions, website development and Web3 community."
+        description="Meet JA₭Ξ (0xjake8), founder of W3C Digital Network (RC: 9579098)—a Nigerian web developer, Web3 builder, and digital educator focused on accessible tech and transparent execution."
         path="/about"
         ogImage="https://i.imgur.com/cGKA8AC.png"
         schema={aboutSchema}
@@ -200,9 +200,12 @@ export default function About() {
               <h2 className="text-5xl sm:text-6xl lg:text-7xl font-display font-bold leading-[1.05] tracking-tight text-white">
                 {branding.founderName}
               </h2>
+              <p className="mt-3 text-sm font-mono tracking-[0.16em] text-primary/80">
+                @{branding.founderUsername}
+              </p>
               <div className="h-1 w-12 bg-primary my-7 rounded-full" />
               <p className="text-base sm:text-lg md:text-xl text-white/75 leading-relaxed max-w-2xl">
-                I work across technology, digital services, crypto, Web3 and creative projects. W3C Digital Network is where these interests come together through practical products, services and communities.
+                {branding.founderBio}
               </p>
             </div>
           </motion.div>

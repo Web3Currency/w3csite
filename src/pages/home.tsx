@@ -177,36 +177,57 @@ export default function Home() {
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": "ProfessionalService",
-        "@id": "https://web3currency.online/#business",
+        "@type": "Organization",
+        "@id": "https://web3currency.online/#organization",
         "name": branding.businessName,
-        "image": "https://web3currency.online/opengraph.jpeg",
+        "alternateName": "Web3 Currency",
         "url": "https://web3currency.online",
+        "logo": "https://web3currency.online/opengraph.jpeg",
+        "image": "https://web3currency.online/opengraph.jpeg",
         "description": branding.description,
-        "legalName": branding.businessName,
+        "identifier": {
+          "@type": "PropertyValue",
+          "propertyID": "CAC Registration Number",
+          "value": "9579098"
+        },
         "founder": {
           "@id": "https://web3currency.online/#founder"
         },
         "sameAs": [
           "https://x.com/Web3CurrencyNG",
-          "https://t.me/Web3CurrencyNG"
+          "https://t.me/Web3CurrencyNG",
+          "https://github.com/Web3Currency"
         ],
         "address": {
           "@type": "PostalAddress",
           "addressCountry": "NG"
-        }
+        },
+        "email": "w3cdigitalnetwork@gmail.com",
+        "telephone": "+2347032754611"
       },
       {
         "@type": "Person",
         "@id": "https://web3currency.online/#founder",
         "name": branding.founderName,
+        "alternateName": branding.founderUsername,
+        "description": branding.founderBio,
+        "jobTitle": "Web Developer, Web3 Builder, and Digital Educator",
+        "nationality": {
+          "@type": "Country",
+          "name": "Nigeria"
+        },
         "url": "https://web3currency.online/about",
-        "sameAs": [
-          "https://x.com/Web3CurrencyNG",
-          "https://t.me/Web3CurrencyNG"
+        "sameAs": branding.founderProfileUrls,
+        "knowsAbout": [
+          "Web development",
+          "Web3",
+          "Pi Network ecosystem applications",
+          "Artificial intelligence workflows",
+          "Decentralized technologies",
+          "Digital education"
         ],
         "worksFor": {
-          "@id": "https://web3currency.online/#business"
+          "@id": "https://web3currency.online/#organization"
         }
       }
     ]
@@ -216,7 +237,7 @@ export default function Home() {
     <PageTransition>
       <SEO
         title="W3C Digital Network | Digital Solutions & Crypto P2P"
-        description="W3C Digital Network provides practical digital solutions, crypto P2P services through W3C DESK, website development, digital tools and Web3 community resources."
+        description="W3C Digital Network, founded by JA₭Ξ (0xjake8), delivers practical web development, Pi Network ecosystem apps, AI digital solutions, and verified P2P crypto services via W3C DESK."
         path="/"
         schema={schemaOrg}
       />
