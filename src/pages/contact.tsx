@@ -277,12 +277,12 @@ export default function Contact() {
                     href={contact.personalWhatsappUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    onClick={() => trackContactClick("WhatsApp", "Direct Jake Contact Channel")}
+                    onClick={() => trackContactClick("WhatsApp", "Direct JA₭Ξ Contact Channel")}
                     className="group flex min-h-[190px] flex-col items-center rounded-2xl bg-white/[0.05] backdrop-blur-sm shadow-[0_8px_32px_rgba(0,0,0,0.12)] transition-all duration-500 hover:bg-white/[0.07] hover:shadow-[0_12px_36px_rgba(0,0,0,0.18)] p-4 text-center hover:bg-[#a855f7]/[0.04] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#a855f7]"
                   >
                     <MessageCircle className="mb-3 h-8 w-8 text-[#c084fc]" />
-                    <span className="font-bold text-white">Direct Contact (Jake)</span>
-                    <span className="mt-3 inline-flex items-center text-xs font-semibold text-[#c084fc] transition-colors group-hover:text-white">Contact Jake <ArrowRight className="ml-1 h-3 w-3" /></span>
+                    <span className="font-bold text-white">Direct Contact (JA₭Ξ)</span>
+                    <span className="mt-3 inline-flex items-center text-xs font-semibold text-[#c084fc] transition-colors group-hover:text-white">Contact JA₭Ξ <ArrowRight className="ml-1 h-3 w-3" /></span>
                   </a>
                 </div>
               </section>
