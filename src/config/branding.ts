@@ -20,7 +20,7 @@ export interface BrandingConfig {
 
 export const branding: BrandingConfig = {
   businessName: "W3C Digital Network",
-  founderName: "JAKE",
+  founderName: "JA₭Ξ",
   founderImage: "https://i.imgur.com/9q4rYyq.png",
   tagline: "",
   description: "Practical digital solutions built around your needs. Digital Solutions, crypto P2P services through W3C DESK, website development, and a Web3 community.",
