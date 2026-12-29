@@ -22,7 +22,7 @@ export default function About() {
     "@context": "https://schema.org",
     "@type": "AboutPage",
     "name": `Meet ${branding.founderName} | ${branding.businessName}`,
-    "description": `Meet ${branding.founderName}, founder of ${branding.businessName}, and learn about the vision and work behind the network.`,
+    "description": "Meet JA₭Ξ (0xjake8), founder of W3C Digital Network (RC: 9579098)—a Nigerian web developer, Web3 builder, and digital educator focused on accessible tech and transparent execution.",
     "url": "https://web3currency.online/about",
     "isPartOf": {
       "@type": "WebSite",
