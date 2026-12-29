@@ -173,73 +173,12 @@ export default function Home() {
     projects.find(p => p.id === "demola-adetola")
   ].filter((p): p is typeof projects[0] => !!p);
 
-  const schemaOrg = {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "Organization",
-        "@id": "https://web3currency.online/#organization",
-        "name": branding.businessName,
-        "alternateName": "Web3 Currency",
-        "url": "https://web3currency.online",
-        "logo": "https://web3currency.online/opengraph.jpeg",
-        "image": "https://web3currency.online/opengraph.jpeg",
-        "description": branding.description,
-        "identifier": {
-          "@type": "PropertyValue",
-          "propertyID": "CAC Registration Number",
-          "value": "9579098"
-        },
-        "founder": {
-          "@id": "https://web3currency.online/#founder"
-        },
-        "sameAs": [
-          "https://x.com/Web3CurrencyNG",
-          "https://t.me/Web3CurrencyNG",
-          "https://github.com/Web3Currency"
-        ],
-        "address": {
-          "@type": "PostalAddress",
-          "addressCountry": "NG"
-        },
-        "email": "w3cdigitalnetwork@gmail.com",
-        "telephone": "+2347032754611"
-      },
-      {
-        "@type": "Person",
-        "@id": "https://web3currency.online/#founder",
-        "name": branding.founderName,
-        "alternateName": branding.founderUsername,
-        "description": branding.founderBio,
-        "jobTitle": "Web Developer, Web3 Builder, and Digital Educator",
-        "nationality": {
-          "@type": "Country",
-          "name": "Nigeria"
-        },
-        "url": "https://web3currency.online/about",
-        "sameAs": branding.founderProfileUrls,
-        "knowsAbout": [
-          "Web development",
-          "Web3",
-          "Pi Network ecosystem applications",
-          "Artificial intelligence workflows",
-          "Decentralized technologies",
-          "Digital education"
-        ],
-        "worksFor": {
-          "@id": "https://web3currency.online/#organization"
-        }
-      }
-    ]
-  };
-
   return (
     <PageTransition>
       <SEO
         title="W3C Digital Network | Digital Solutions & Crypto P2P"
         description="W3C Digital Network, founded by JA₭Ξ (0xjake8), delivers practical web development, Pi Network ecosystem apps, AI digital solutions, and verified P2P crypto services via W3C DESK."
         path="/"
-        schema={schemaOrg}
       />
       
       {/* Hero Section */}
