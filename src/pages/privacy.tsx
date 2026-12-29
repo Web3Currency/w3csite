@@ -20,7 +20,7 @@ export default function Privacy() {
     <PageTransition>
       <SEO
         title="Privacy Policy - W3C Digital Network"
-        description="Your privacy matters. Learn how W3C Digital Network and Jake handle and protect your personal information."
+        description="Your privacy matters. Learn how W3C Digital Network and JA₭Ξ handle and protect your personal information."
         path="/privacy"
         schema={privacySchema}
       />
@@ -60,7 +60,7 @@ export default function Privacy() {
             <div className="space-y-3">
               <h2 className="text-xl font-display font-bold text-white">1. Who We Are</h2>
               <p>
-                W3C Digital Network is a digital services brand and community operated by Jake. W3C serves an international digital audience. Its W3C DESK fiat settlement is Naira-based, while its community, content, digital products, and other digital services are not limited to Nigeria. It provides services including:
+                W3C Digital Network is a digital services brand and community operated by JA₭Ξ. W3C serves an international digital audience. Its W3C DESK fiat settlement is Naira-based, while its community, content, digital products, and other digital services are not limited to Nigeria. It provides services including:
               </p>
               <ul className="list-disc pl-5 mt-2 space-y-1 text-white/70">
                 <li>Digital Solutions</li>
