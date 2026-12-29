@@ -235,7 +235,7 @@ export default function Services() {
           itemOffered: {
             "@type": "Service",
             name: "Digital Solutions",
-            description: "A questionnaire that helps JAKE understand a digital problem, idea, AI need, or online-presence goal before the conversation continues.",
+            description: "A questionnaire that helps JA₭Ξ understand a digital problem, idea, AI need, or online-presence goal before the conversation continues.",
           },
         },
         {
