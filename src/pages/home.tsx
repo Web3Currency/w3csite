@@ -173,52 +173,12 @@ export default function Home() {
     projects.find(p => p.id === "demola-adetola")
   ].filter((p): p is typeof projects[0] => !!p);
 
-  const schemaOrg = {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "ProfessionalService",
-        "@id": "https://web3currency.online/#business",
-        "name": branding.businessName,
-        "image": "https://web3currency.online/opengraph.jpeg",
-        "url": "https://web3currency.online",
-        "description": branding.description,
-        "legalName": branding.businessName,
-        "founder": {
-          "@id": "https://web3currency.online/#founder"
-        },
-        "sameAs": [
-          "https://x.com/Web3CurrencyNG",
-          "https://t.me/Web3CurrencyNG"
-        ],
-        "address": {
-          "@type": "PostalAddress",
-          "addressCountry": "NG"
-        }
-      },
-      {
-        "@type": "Person",
-        "@id": "https://web3currency.online/#founder",
-        "name": branding.founderName,
-        "url": "https://web3currency.online/about",
-        "sameAs": [
-          "https://x.com/Web3CurrencyNG",
-          "https://t.me/Web3CurrencyNG"
-        ],
-        "worksFor": {
-          "@id": "https://web3currency.online/#business"
-        }
-      }
-    ]
-  };
-
   return (
     <PageTransition>
       <SEO
         title="W3C Digital Network | Digital Solutions & Crypto P2P"
-        description="W3C Digital Network provides practical digital solutions, crypto P2P services through W3C DESK, website development, digital tools and Web3 community resources."
+        description="W3C Digital Network, founded by JA₭Ξ (0xjake8), delivers practical web development, Pi Network ecosystem apps, AI digital solutions, and verified P2P crypto services via W3C DESK."
         path="/"
-        schema={schemaOrg}
       />
       
       {/* Hero Section */}
@@ -823,7 +783,7 @@ export default function Home() {
                 </div>
                 <Link
                   href="/contact"
-                  aria-label="Contact JAKE"
+                  aria-label="Contact JA₭Ξ"
                   className="shrink-0 w-9 h-9 rounded-full border border-primary/30 bg-primary/10 text-primary flex items-center justify-center hover:bg-primary/20 transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-primary"
                 >
                   <ArrowRight className="w-4 h-4" />
@@ -851,7 +811,7 @@ export default function Home() {
                   </div>
                   <Link
                     href="/contact"
-                    aria-label="Contact JAKE"
+                    aria-label="Contact JA₭Ξ"
                     className="shrink-0 w-9 h-9 rounded-full border border-primary/30 bg-primary/10 text-primary flex items-center justify-center hover:bg-primary/20 transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-primary"
                   >
                     <ArrowRight className="w-4 h-4" />

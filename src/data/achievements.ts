@@ -29,7 +29,7 @@ export const achievements: Achievement[] = [
     id: "human_support",
     title: "Real Human Support",
     description: "You deal directly with me, getting clear answers and practical guidance.",
-    metric: "Direct access to JAKE for continuous learning",
+    metric: "Direct access to JA₭Ξ for continuous learning",
     iconName: "headset"
   }
 ];

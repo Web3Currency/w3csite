@@ -7,6 +7,9 @@ export interface Principle {
 export interface BrandingConfig {
   businessName: string;
   founderName: string;
+  founderUsername: string;
+  founderBio: string;
+  founderProfileUrls: string[];
   founderImage: string;
   tagline: string;
   description: string;
@@ -20,7 +23,10 @@ export interface BrandingConfig {
 
 export const branding: BrandingConfig = {
   businessName: "W3C Digital Network",
-  founderName: "JAKE",
+  founderName: "JA₭Ξ",
+  founderUsername: "0xjake8",
+  founderBio: "JA₭Ξ is a Nigerian web developer, Web3 builder, and the founder of W3C Digital Network (Web3 Currency), a registered digital services enterprise (RC: 9579098). Beginning in visual creativity, he expanded into full-stack web development, AI workflows, and decentralized technologies—building applications for the Pi Network ecosystem, developing corporate web infrastructure, and operating W3C DESK, a peer-to-peer digital asset desk. Through W3C Community, he also leads free educational initiatives on Web3 and digital skills.",
+  founderProfileUrls: ["https://x.com/0xjake8", "https://linktr.ee/0xjake8"],
   founderImage: "https://i.imgur.com/9q4rYyq.png",
   tagline: "",
   description: "Practical digital solutions built around your needs. Digital Solutions, crypto P2P services through W3C DESK, website development, and a Web3 community.",

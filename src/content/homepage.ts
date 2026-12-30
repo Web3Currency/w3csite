@@ -150,7 +150,7 @@ export const homepageContent: HomepageContent = {
       {
         iconName: "shield",
         pillar: "Direct Founder Access",
-        meaning: "You communicate directly with JAKE throughout your project or service request.",
+        meaning: "You communicate directly with JA₭Ξ throughout your project or service request.",
         fact: "Clear communication from the first conversation"
       },
       {

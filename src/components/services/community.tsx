@@ -160,7 +160,7 @@ export default function CommunityService() {
             <div className="space-y-3">
               {[
                 "No spam or scams.",
-                "No impersonation of Jake, W3C, admins, or other members.",
+                "No impersonation of JA₭Ξ, W3C, admins, or other members.",
                 "Admins will not DM members first.",
                 "No hype or guaranteed returns.",
                 "Keep the community respectful and useful.",

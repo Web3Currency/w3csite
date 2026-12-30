@@ -14,7 +14,7 @@ export interface NavigationConfig {
 export const navigation: NavigationConfig = {
   headerLinks: [
     { href: "/", label: "Home" },
-    { href: "/about", label: "Meet JAKE" },
+    { href: "/about", label: "Meet JA₭Ξ" },
     { href: "/services", label: "What I Do" },
     { href: "/projects", label: "Projects" },
     { href: "/blog", label: "Blog" },
@@ -22,7 +22,7 @@ export const navigation: NavigationConfig = {
     { href: "/ledger", label: "P2P Ledger" }
   ],
   footerQuickLinks: [
-    { href: "/about", label: "Meet JAKE" },
+    { href: "/about", label: "Meet JA₭Ξ" },
     { href: "/services", label: "What I Do" },
     { href: "/projects", label: "Projects" },
     { href: "/blog", label: "Blog" },
