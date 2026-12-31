@@ -146,10 +146,6 @@ export default function About() {
               <p className="mt-6 max-w-xl text-base leading-relaxed text-white/65 sm:text-lg">
                 I bring ideas to life through digital products, practical services and communities built around useful technology.
               </p>
-              <div className="mt-8 flex items-center gap-3 text-xs font-mono uppercase tracking-[0.16em] text-white/40">
-                <span className="h-px w-9 bg-[#F0A34A]" />
-                Technology · Creativity · Community
-              </div>
             </motion.div>
 
             <motion.div
@@ -160,7 +156,7 @@ export default function About() {
             >
               <div className="relative aspect-[4/5] overflow-hidden rounded-[1.75rem] border border-white/10 bg-zinc-900 shadow-[0_28px_90px_rgba(0,0,0,0.42)]">
                 <img
-                  src={branding.founderImage}
+                  src="https://i.imgur.com/cGKA8AC.png"
                   alt="JA₭Ξ, founder of W3C Digital Network"
                   className="h-full w-full object-cover object-top"
                   fetchPriority="high"
@@ -169,9 +165,6 @@ export default function About() {
                 <div className="absolute bottom-5 left-5 right-5 flex items-end justify-between gap-4">
                   <span className="text-xs font-mono uppercase tracking-[0.18em] text-white/85">
                     The founder
-                  </span>
-                  <span className="text-xs font-mono text-white/60">
-                    W3C · 01
                   </span>
                 </div>
               </div>
