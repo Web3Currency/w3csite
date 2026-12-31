@@ -6,7 +6,6 @@ import { Link } from "wouter";
 import {
   ArrowRight,
   ArrowUpRight,
-  CheckCircle2,
   Github
 } from "lucide-react";
 import { SiWhatsapp } from "react-icons/si";
