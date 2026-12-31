@@ -779,7 +779,7 @@ export default function Home() {
                 <FounderAvatar />
                 <div className="min-w-0 flex-1 text-left">
                   <div className="font-display font-bold text-white text-base leading-tight">{branding.founderName}</div>
-                  <div className="text-xs text-muted-foreground font-mono mt-1">{branding.businessName}</div>
+                  <div className="text-xs text-muted-foreground font-mono mt-1">@0xjake8</div>
                 </div>
                 <Link
                   href="/contact"
@@ -807,7 +807,7 @@ export default function Home() {
                   <FounderAvatar sizeClass="w-12 h-12" />
                   <div className="min-w-0 flex-1 text-left">
                     <div className="font-display font-bold text-white text-base leading-tight">{branding.founderName}</div>
-                    <div className="text-xs text-muted-foreground font-mono mt-0.5">{branding.businessName}</div>
+                    <div className="text-xs text-muted-foreground font-mono mt-0.5">@0xjake8</div>
                   </div>
                   <Link
                     href="/contact"
