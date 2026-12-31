@@ -120,96 +120,59 @@ export default function About() {
         schema={aboutSchema}
       />
 
-      {/* About visual hero */}
-      <section className="relative min-h-[360px] md:min-h-[500px] overflow-hidden bg-black border-b border-white/[0.08] flex items-center justify-center">
-        <div className="absolute inset-0 pointer-events-none overflow-hidden">
-          <div className="absolute inset-0 opacity-[0.16] [background-image:linear-gradient(rgba(255,255,255,0.12)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,0.12)_1px,transparent_1px)] [background-size:64px_64px]" />
-          <div className="absolute w-[min(80vw,720px)] aspect-square rounded-full border border-primary/20 left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2" />
-          <div className="absolute w-[min(62vw,560px)] aspect-square rounded-full border border-white/10 left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2" />
-          <div className="absolute w-[min(42vw,380px)] aspect-square rounded-full border border-primary/25 left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2" />
-          <div className="absolute w-[min(34vw,300px)] aspect-square rounded-full bg-primary/20 blur-[100px] left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2" />
-          <motion.div
-            initial={{ rotate: -18, scale: 0.92, opacity: 0 }}
-            animate={{ rotate: 0, scale: 1, opacity: 1 }}
-            transition={{ duration: 1.4, ease: "easeOut" }}
-            className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-[min(32vw,280px)] aspect-square"
-          >
-            <div className="absolute inset-0 rounded-[32%] border border-primary/50 rotate-45 shadow-[0_0_80px_rgba(139,92,246,0.16)]" />
-            <div className="absolute inset-[18%] rounded-full border border-white/20" />
-            <div className="absolute inset-[34%] rounded-full bg-gradient-to-br from-primary/70 via-violet-500/25 to-transparent blur-[1px]" />
-            <div className="absolute w-3 h-3 rounded-full bg-white shadow-[0_0_24px_rgba(255,255,255,0.9)] top-[8%] left-1/2" />
-            <div className="absolute w-2.5 h-2.5 rounded-full bg-primary shadow-[0_0_22px_rgba(139,92,246,0.9)] bottom-[12%] right-[10%]" />
-          </motion.div>
-          <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,transparent_0%,rgba(0,0,0,0.38)_72%,#000_100%)]" />
-        </div>
-        <div className="site-container relative z-10 py-20 md:py-28">
-          <motion.div
-            initial={{ opacity: 0, y: 18 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8, ease: "easeOut" }}
-            className="max-w-3xl mx-auto text-center"
-          >
-            <span className="text-xs uppercase tracking-[0.24em] font-mono font-semibold text-primary">
-              W3C Digital Network
-            </span>
-            <h1 className="mt-5 text-4xl sm:text-6xl lg:text-7xl font-display font-bold leading-[1.05] tracking-tight text-white">
-              Ideas, connected.
-            </h1>
-            <p className="mt-5 text-sm sm:text-base text-white/55 tracking-[0.12em] uppercase">
-              Technology · Creativity · Community
-            </p>
-          </motion.div>
-        </div>
-      </section>
-
-      {/* Founder introduction */}
-      <section className="py-16 md:py-24 bg-zinc-950 border-b border-white/[0.08]">
-        <div className="site-container">
-          <motion.div
-            initial={{ opacity: 0, y: 22 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, margin: "-80px" }}
-            transition={{ duration: 0.7, ease: "easeOut" }}
-            className="grid lg:grid-cols-[0.9fr_1.1fr] gap-8 lg:gap-14 items-center max-w-6xl mx-auto"
-          >
-            <div className="relative overflow-hidden rounded-3xl min-h-[420px] sm:min-h-[520px] bg-black border border-white/10">
-              <img
-                src="https://i.imgur.com/cGKA8AC.png"
-                alt=""
-                aria-hidden="true"
-                className="absolute inset-0 w-full h-full object-cover object-[center_25%] scale-110 blur-2xl opacity-55"
-              />
-              <motion.img
-                src="https://i.imgur.com/cGKA8AC.png"
-                alt="JA₭Ξ, founder of W3C Digital Network"
-                initial={{ opacity: 0, scale: 1.025 }}
-                whileInView={{ opacity: 1, scale: 1 }}
-                viewport={{ once: true }}
-                transition={{ duration: 1, ease: "easeOut" }}
-                className="absolute inset-0 w-full h-full object-contain object-center"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/65 via-transparent to-black/10" />
-              <span className="absolute bottom-5 left-6 text-xs uppercase tracking-[0.22em] font-mono text-white/75">
-                The person behind the network
-              </span>
-            </div>
-            <div className="py-3 lg:py-8">
-              <span className="text-xs uppercase tracking-[0.2em] font-mono font-semibold text-primary block mb-5">
-                Meet the Founder
-              </span>
-              <h2 className="text-5xl sm:text-6xl lg:text-7xl font-display font-bold leading-[1.05] tracking-tight text-white">
-                {branding.founderName}
+      {/* Founder hero */}
+      <section className="relative overflow-hidden bg-black border-b border-white/[0.08]">
+        <div className="site-container relative z-10 py-14 sm:py-20 lg:py-24">
+          <div className="grid items-center gap-10 lg:grid-cols-[1.05fr_0.95fr] lg:gap-16">
+            <motion.div
+              initial={{ opacity: 0, y: 22 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.75, ease: "easeOut" }}
+              className="max-w-2xl"
+            >
+              <p className="mb-5 text-xs font-mono font-semibold uppercase tracking-[0.24em] text-primary">
+                Founder · W3C Digital Network
+              </p>
+              <h1 className="font-display text-5xl font-bold leading-[0.98] tracking-tight text-white sm:text-6xl lg:text-7xl xl:text-[5.5rem]">
+                JA₭Ξ
+              </h1>
+              <p className="mt-3 text-sm font-mono tracking-[0.16em] text-white/45">
+                @0xjake8
+              </p>
+              <h2 className="mt-9 max-w-xl font-display text-3xl font-semibold leading-[1.12] tracking-tight text-white sm:text-4xl lg:text-[3.25rem]">
+                Building where creativity meets{" "}
+                <span className="text-[#F0A34A]">technology.</span>
               </h2>
-              <p className="mt-3 text-sm font-mono tracking-[0.16em] text-primary/80">
-                @{branding.founderUsername}
+              <p className="mt-6 max-w-xl text-base leading-relaxed text-white/65 sm:text-lg">
+                I bring ideas to life through digital products, practical services and communities built around useful technology.
               </p>
-              <div className="h-1 w-12 bg-primary my-7 rounded-full" />
-              <p className="text-base sm:text-lg md:text-xl text-white/75 leading-relaxed max-w-2xl">
-                {branding.founderBio}
-              </p>
-            </div>
-          </motion.div>
+            </motion.div>
+
+            <motion.div
+              initial={{ opacity: 0, y: 18, scale: 0.985 }}
+              animate={{ opacity: 1, y: 0, scale: 1 }}
+              transition={{ duration: 0.9, ease: "easeOut", delay: 0.12 }}
+              className="relative mx-auto w-full max-w-[520px] lg:mx-0 lg:justify-self-end"
+            >
+              <div className="relative aspect-[4/5] overflow-hidden rounded-[1.75rem] border border-white/10 bg-zinc-900 shadow-[0_28px_90px_rgba(0,0,0,0.42)]">
+                <img
+                  src="https://i.imgur.com/cGKA8AC.png"
+                  alt="JA₭Ξ, founder of W3C Digital Network"
+                  className="h-full w-full object-cover object-top"
+                  fetchPriority="high"
+                />
+                <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/35 via-transparent to-transparent" />
+                <div className="absolute bottom-5 left-5 right-5 flex items-end justify-between gap-4">
+                  <span className="text-xs font-mono uppercase tracking-[0.18em] text-white/85">
+                    The founder
+                  </span>
+                </div>
+              </div>
+              <div className="pointer-events-none absolute -bottom-5 -right-4 -z-0 h-28 w-28 rounded-full bg-primary/20 blur-3xl" />
+            </motion.div>
+          </div>
         </div>
+        <div className="pointer-events-none absolute -left-40 top-10 h-80 w-80 rounded-full bg-primary/[0.08] blur-[110px]" />
       </section>
 
       {/* Background and vision */}

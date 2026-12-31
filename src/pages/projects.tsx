@@ -3,27 +3,10 @@ import { SEO } from "@/components/shared/seo";
 import { PageTransition } from "@/components/shared/page-transition";
 import { MotionGlassCard, GlassCard } from "@/components/shared/glass-card";
 import { Link } from "wouter";
-import { 
-  ArrowRight, 
-  ArrowUpRight, 
-  CheckCircle2, 
-  Layers, 
-  Laptop, 
-  Globe, 
-  Palette, 
-  GitBranch, 
-  Cpu, 
-  Code, 
-  Terminal, 
-  Sparkles, 
-  Glasses, 
-  Workflow, 
-  FolderGit2,
-  Github,
-  FileCode,
-  LineChart,
-  ChevronLeft,
-  ChevronRight
+import {
+  ArrowRight,
+  ArrowUpRight,
+  Github
 } from "lucide-react";
 import { SiWhatsapp } from "react-icons/si";
 import { contact } from "@/config/contact";
@@ -32,40 +15,6 @@ import { motion, AnimatePresence } from "framer-motion";
 import { projects } from "@/data/portfolio";
 
 export default function Projects() {
-  const techStacks = [
-    {
-      title: "AI-Assisted Development",
-      icon: Cpu,
-      tags: ["Planning & Prototyping", "Code Assistance", "Debugging & Testing", "Content & Research", "Workflow Support"],
-      description: "AI-assisted methods I use to plan, explore ideas, solve problems, and speed up parts of the build process while keeping the final decisions human-led."
-    },
-    {
-      title: "Modern Web",
-      icon: Code,
-      tags: ["Responsive Websites", "Web Applications", "Interactive Interfaces", "Performance", "Accessibility"],
-      description: "A modern web approach focused on responsive websites, useful web applications, clear interfaces, and reliable experiences across devices."
-    },
-    {
-      title: "Development & Deployment",
-      icon: GitBranch,
-      tags: ["Version Control", "Deployment", "Database Integration", "API Integration", "Data Management"],
-      description: "The supporting systems behind reliable delivery, including version control, deployment, data storage, databases, and connections between digital services."
-    },
-    {
-      title: "Design & Experience",
-      icon: Palette,
-      tags: ["Visual Direction", "Responsive Design", "User Flows", "Business Websites", "Clear Interfaces"],
-      description: "A practical design approach focused on visual direction, clarity, usability, consistency, and helping people understand what a digital product offers."
-    },
-    {
-      title: "Web3 Experience",
-      icon: Globe,
-      tags: ["Crypto Operations", "Blockchain Projects", "Testnet Work", "Web3 Communities", "Digital Asset Research"],
-      description: "Hands-on experience across crypto operations, blockchain projects, testnet work, digital asset research, and Web3 community tools."
-    }
-  ];
-
-  const [currentIndex, setCurrentIndex] = useState(0);
   const [selectedProjectCategory, setSelectedProjectCategory] = useState("all");
 
   const filterOptions = [
@@ -95,23 +44,6 @@ export default function Projects() {
     }
     return true;
   });
-
-  const handleNext = () => {
-    setCurrentIndex((prev) => (prev + 1) % techStacks.length);
-  };
-
-  const handlePrev = () => {
-    setCurrentIndex((prev) => (prev - 1 + techStacks.length) % techStacks.length);
-  };
-
-  const handleDragEnd = (_: any, info: any) => {
-    const swipeThreshold = 50;
-    if (info.offset.x > swipeThreshold) {
-      handlePrev();
-    } else if (info.offset.x < -swipeThreshold) {
-      handleNext();
-    }
-  };
 
   const portfolioSchema = {
     "@context": "https://schema.org",
@@ -322,131 +254,6 @@ export default function Projects() {
       </section>
 
 
-
-      {/* Technology Stack Carousel Section */}
-      <section className="py-20 md:py-28 bg-black relative overflow-hidden border-t border-white/[0.04]">
-        {/* Decorative background glow */}
-        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-primary/5 rounded-full blur-[120px] pointer-events-none" />
-        
-        <div className="site-container relative z-10">
-          <div className="text-center max-w-3xl mx-auto mb-16 space-y-4">
-            <h2 className="text-3xl sm:text-4xl md:text-5xl font-display font-bold text-white tracking-tight animate-fade-in">
-              Technology Stack
-            </h2>
-          </div>
-
-          {/* Carousel container */}
-          <div className="relative max-w-4xl mx-auto" id="tech-stack-carousel">
-            <div className="w-full">
-              
-              {/* Central Card Stage */}
-              <div className="w-full">
-                <AnimatePresence mode="wait">
-                  <motion.div
-                    key={currentIndex}
-                    initial={{ opacity: 0, scale: 0.96 }}
-                    animate={{ opacity: 1, scale: 1 }}
-                    exit={{ opacity: 0, scale: 0.96 }}
-                    transition={{ type: "spring", stiffness: 260, damping: 25 }}
-                    drag="x"
-                    dragConstraints={{ left: 0, right: 0 }}
-                    dragElastic={0.4}
-                    onDragEnd={handleDragEnd}
-                    className="cursor-grab active:cursor-grabbing touch-pan-y"
-                  >
-                    <GlassCard className="p-6 sm:p-10 border-0 hover:border-0 bg-white/[0.015] hover:bg-white/[0.02] transition-all duration-300 relative overflow-hidden min-h-[380px] sm:min-h-[340px] flex flex-col justify-between rounded-2xl group">
-                      
-                      {/* Purple accent lighting background glow */}
-                      <div className="absolute top-0 right-0 w-48 h-48 bg-primary/10 rounded-full blur-[80px] pointer-events-none group-hover:bg-primary/15 transition-all duration-500" />
-                      
-                      <div className="space-y-6">
-                        {/* Header: Icon & Title */}
-                        <div className="flex items-center gap-4">
-                          <div className="w-12 h-12 rounded-xl border border-primary/20 bg-primary/5 flex items-center justify-center text-primary shrink-0 shadow-inner group-hover:scale-105 transition-transform duration-300">
-                            {(() => {
-                              const IconComponent = techStacks[currentIndex].icon;
-                              return <IconComponent className="w-6 h-6" />;
-                            })()}
-                          </div>
-                          <h3 className="font-display font-bold text-white text-lg sm:text-2xl tracking-tight leading-tight">
-                            {techStacks[currentIndex].title}
-                          </h3>
-                        </div>
-
-                        {/* Description */}
-                        <p className="text-xs sm:text-base text-muted-foreground leading-relaxed">
-                          {techStacks[currentIndex].description}
-                        </p>
-                      </div>
-
-                      {/* Technology Tags/Pills */}
-                      <div className="mt-8 pt-6 border-t border-white/[0.06]">
-                        <h4 className="text-[10px] font-mono text-white/40 uppercase tracking-widest font-bold mb-3">
-                          Key Areas
-                        </h4>
-                        <div className="flex flex-wrap gap-1.5 sm:gap-2">
-                          {techStacks[currentIndex].tags.map((tag) => (
-                            <span 
-                              key={tag} 
-                              className="text-[10px] sm:text-xs font-mono text-white/80 bg-white/5 hover:bg-white/10 border border-white/10 px-2.5 py-1 sm:px-3 sm:py-1.5 rounded-full transition-colors duration-200"
-                            >
-                              {tag}
-                            </span>
-                          ))}
-                        </div>
-                      </div>
-
-                    </GlassCard>
-                  </motion.div>
-                </AnimatePresence>
-              </div>
-
-            </div>
-
-            {/* Carousel controls and pagination below the card */}
-            <div className="flex items-center justify-center gap-3 sm:gap-5 mt-8">
-              <button
-                onClick={handlePrev}
-                className="w-10 h-10 sm:w-12 sm:h-12 rounded-full border border-white/10 bg-white/[0.02] hover:bg-white/[0.08] hover:border-primary/40 text-white hover:text-primary flex items-center justify-center transition-all duration-300 shrink-0 shadow-lg group focus:outline-none focus:ring-1 focus:ring-primary/40"
-                aria-label="Previous Slide"
-              >
-                <ChevronLeft className="w-5 h-5 group-hover:-translate-x-0.5 transition-transform" />
-              </button>
-
-              <div className="flex items-center justify-center gap-3">
-                {techStacks.map((_, idx) => (
-                  <button
-                    key={idx}
-                    onClick={() => setCurrentIndex(idx)}
-                    className="relative h-2.5 focus:outline-none focus:ring-1 focus:ring-primary/40 rounded-full transition-all duration-300"
-                    style={{ width: currentIndex === idx ? "24px" : "10px" }}
-                    aria-label={`Go to slide ${idx + 1}`}
-                  >
-                    <motion.div
-                      className={`absolute inset-0 rounded-full ${
-                        currentIndex === idx 
-                          ? "bg-primary" 
-                          : "bg-white/20 hover:bg-white/40"
-                      }`}
-                      layoutId="activeDot"
-                      transition={{ type: "spring", stiffness: 300, damping: 30 }}
-                    />
-                  </button>
-                ))}
-              </div>
-
-              <button
-                onClick={handleNext}
-                className="w-10 h-10 sm:w-12 sm:h-12 rounded-full border border-white/10 bg-white/[0.02] hover:bg-white/[0.08] hover:border-primary/40 text-white hover:text-primary flex items-center justify-center transition-all duration-300 shrink-0 shadow-lg group focus:outline-none focus:ring-1 focus:ring-primary/40"
-                aria-label="Next Slide"
-              >
-                <ChevronRight className="w-5 h-5 group-hover:translate-x-0.5 transition-transform" />
-              </button>
-            </div>
-
-          </div>
-        </div>
-      </section>
 
       {/* Final Web Development CTA */}
       <section className="py-20 md:py-28 bg-black border-t border-white/[0.08]">
